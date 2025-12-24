@@ -2,85 +2,85 @@
 
 ![State Widget](img/collection-state.png)
 
-## Beschreibung
+## Description
 
-Das State Widget dient zur Anzeige und Steuerung von Zuständen verschiedener Datentypen (boolean, number, string, mixed). Es bietet flexible Anzeigeoptionen und unterstützt Push-Button-Funktionalität.
+The State Widget is used to display and control states of various data types (boolean, number, string, mixed). It offers flexible display options and supports push-button functionality.
 
-## Einstellungshierarchie
+## Settings Hierarchy
 
-Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
+This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
 
-Die Widget-spezifischen und Value-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
+The widget-specific and value-specific settings override the more general settings.
 
-## Widget-spezifische Einstellungen
+## Widget-Specific Settings
 
-| Feldname        | Typ      | Standard | Beschreibung                                               | Bedingung                                  |
-| --------------- | -------- | -------- | ---------------------------------------------------------- | ------------------------------------------ |
-| onlyStates      | checkbox | false    | Nur Zustände anzeigen (Werte aus values\_count)             | Nur sichtbar wenn values\_count > 0         |
-| statePushButton | checkbox | false    | Taster-Modus: Wert\[1] beim Drücken, Wert\[2] beim Loslassen | Nur bei onlyStates=true und genau 2 Werten |
-| onlyDisplay     | checkbox | false    | Nur Anzeige (keine Schreibrechte auf OID)                  | Nur wenn write=true                        |
-| noIcon          | checkbox | false    | Kein Icon anzeigen                                         | -                                          |
-| noValue         | checkbox | false    | Keinen Wert anzeigen                                       | -                                          |
+| Field Name      | Type     | Default | Description                                              | Condition                                      |
+| --------------- | -------- | ------- | -------------------------------------------------------- | ---------------------------------------------- |
+| onlyStates      | checkbox | false   | Show only states (values from values\_count)              | Only visible when values\_count > 0             |
+| statePushButton | checkbox | false   | Push-button mode: Value\[1] on press, Value\[2] on release | Only with onlyStates=true and exactly 2 values |
+| onlyDisplay     | checkbox | false   | Display only (no write permissions on OID)               | Only when write=true                           |
+| noIcon          | checkbox | false   | Don't show icon                                          | -                                              |
+| noValue         | checkbox | false   | Don't show value                                         | -                                              |
 
-## Datentypen
+## Data Types
 
-Das State Widget unterstützt folgende Datentypen:
+The State Widget supports the following data types:
 
 ### Boolean
 
-*   Zwei Werte: true (Wert\[1]) und false (Wert\[2])
-*   Typische Anwendung: Ein/Aus-Schalter, Statusanzeige
+*   Two values: true (Value\[1]) and false (Value\[2])
+*   Typical application: On/Off switch, status display
 
 ### Number
 
-*   Numerische Werte
-*   Unterstützt Einheiten und Formatierung
-*   Typische Anwendung: Temperatur, Helligkeit, Prozentsätze
+*   Numeric values
+*   Supports units and formatting
+*   Typical application: Temperature, brightness, percentages
 
 ### String
 
-*   Textwerte
-*   Beliebige Zeichenketten
-*   Typische Anwendung: Statusmeldungen, Modi
+*   Text values
+*   Any character strings
+*   Typical application: Status messages, modes
 
 ### Mixed
 
-*   Beliebige Werte
-*   Flexible Anzeige verschiedener Datentypen
-*   Typische Anwendung: Universelle Statusanzeige
+*   Any values
+*   Flexible display of different data types
+*   Typical application: Universal status display
 
-## Push-Button-Funktionalität
+## Push-Button Functionality
 
-Bei aktiviertem **onlyStates** und genau **2 definierten Werten** kann der Taster-Modus verwendet werden:
+With **onlyStates** enabled and exactly **2 defined values**, push-button mode can be used:
 
-*   **Beim Drücken**: Wert\[1] wird an die OID gesendet
-*   **Beim Loslassen**: Wert\[2] wird an die OID gesendet
+*   **On press**: Value\[1] is sent to the OID
+*   **On release**: Value\[2] is sent to the OID
 
-Dies ermöglicht z.B. Rollladensteuerung (Drücken = Auf, Loslassen = Stop) oder Fernbedienungsfunktionen.
+This enables e.g. shutter control (press = Up, release = Stop) or remote control functions.
 
-**Hinweis:** statePushButton wird nur angezeigt, wenn onlyStates aktiviert ist und genau 2 Werte definiert sind.
+**Note:** statePushButton is only displayed when onlyStates is enabled and exactly 2 values are defined.
 
-## Value-spezifische Einstellungen
+## Value-Specific Settings
 
-Wenn **values\_count > 0** ist, können für jeden Wert individuelle Einstellungen vorgenommen werden, die die Common-Einstellungen überschreiben:
+When **values\_count > 0**, individual settings can be made for each value that override the Common settings:
 
-| Feldname (Suffix)                       | Beschreibung                                        |
-| --------------------------------------- | --------------------------------------------------- |
-| icon1, icon2, ...                       | Individuelles großes Icon für Wert 1, 2, ...        |
-| iconSmall1, iconSmall2, ...             | Individuelles kleines Icon (SVG) für Wert 1, 2, ... |
-| iconSize1, iconSize2, ...               | Individuelle Icon-Größe für Wert 1, 2, ...          |
-| iconColor1, iconColor2, ...             | Individuelle Icon-Farbe für Wert 1, 2, ...          |
-| header1, header2, ...                   | Individueller Header-Text für Wert 1, 2, ...        |
-| footer1, footer2, ...                   | Individueller Footer-Text für Wert 1, 2, ...        |
-| textColor1, textColor2, ...             | Individuelle Textfarbe für Wert 1, 2, ...           |
-| backgroundColor1, backgroundColor2, ... | Individuelle Hintergrundfarbe für Wert 1, 2, ...    |
-| ...                                     | Alle Common-Felder mit Suffix                       |
+| Field Name (Suffix)                     | Description                                     |
+| --------------------------------------- | ----------------------------------------------- |
+| icon1, icon2, ...                       | Individual large icon for value 1, 2, ...       |
+| iconSmall1, iconSmall2, ...             | Individual small icon (SVG) for value 1, 2, ... |
+| iconSize1, iconSize2, ...               | Individual icon size for value 1, 2, ...        |
+| iconColor1, iconColor2, ...             | Individual icon color for value 1, 2, ...       |
+| header1, header2, ...                   | Individual header text for value 1, 2, ...      |
+| footer1, footer2, ...                   | Individual footer text for value 1, 2, ...      |
+| textColor1, textColor2, ...             | Individual text color for value 1, 2, ...       |
+| backgroundColor1, backgroundColor2, ... | Individual background color for value 1, 2, ... |
+| ...                                     | All Common fields with suffix                   |
 
-**Beispiel:** Für einen Boolean-Zustand mit 2 Werten (true/false):
+**Example:** For a boolean state with 2 values (true/false):
 
-*   `icon1` = Glühbirne leuchtend (für true)
-*   `icon2` = Glühbirne aus (für false)
-*   `backgroundColor1` = Gelb (für true)
-*   `backgroundColor2` = Grau (für false)
+*   `icon1` = Light bulb on (for true)
+*   `icon2` = Light bulb off (for false)
+*   `backgroundColor1` = Yellow (for true)
+*   `backgroundColor2` = Gray (for false)
 
-So erhält jeder Zustandswert eine individuelle visuelle Darstellung.
+This gives each state value an individual visual representation.

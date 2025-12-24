@@ -2,187 +2,187 @@
 
 ![Gauge Widget](img/collection-gauge.png)
 
-## Beschreibung
+## Description
 
-Das Gauge Widget zeigt numerische Werte als Linear- oder Radial-Gauge an. Es bietet umfangreiche Konfigurationsmöglichkeiten für ein professionelles Aussehen.
+The Gauge Widget displays numeric values as linear or radial gauges. It offers extensive configuration options for a professional appearance.
 
-## Einstellungshierarchie
+## Settings Hierarchy
 
-Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
+This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
 
-Die Widget-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
+The widget-specific settings override the more general settings.
 
-## Grundeinstellungen
+## Basic Settings
 
-| Feldname      | Typ      | Standard | Beschreibung                    | Bedingung |
-| ------------- | -------- | -------- | ------------------------------- | --------- |
-| gaugeType     | select   | 'linear' | Typ des Gauges (linear, radial) | -         |
-| gaugeMinValue | number   | 0        | Minimaler Wert                  | -         |
-| gaugeMaxValue | number   | 100      | Maximaler Wert                  | -         |
-| gaugePadding  | number   | 10       | Innenabstand des Gauges         | -         |
-| gaugeIconFit  | checkbox | false    | Icon an Gauge-Größe anpassen    | -         |
+| Field Name    | Type     | Default  | Description                    | Condition |
+| ------------- | -------- | -------- | ------------------------------ | --------- |
+| gaugeType     | select   | 'linear' | Type of gauge (linear, radial) | -         |
+| gaugeMinValue | number   | 0        | Minimum value                  | -         |
+| gaugeMaxValue | number   | 100      | Maximum value                  | -         |
+| gaugePadding  | number   | 10       | Inner padding of the gauge     | -         |
+| gaugeIconFit  | checkbox | false    | Fit icon to gauge size         | -         |
 
-## Linear Gauge Einstellungen
+## Linear Gauge Settings
 
 ### Borders
 
-| Feldname                | Typ    | Standard | Beschreibung            | Bedingung                  |
-| ----------------------- | ------ | -------- | ----------------------- | -------------------------- |
-| linearGaugeBorderShadow | text   | -        | Schatten für den Rahmen | Nur bei gaugeType='linear' |
-| linearGaugeBorderWidth  | number | -        | Breite des Rahmens      | Nur bei gaugeType='linear' |
-| linearGaugeBorderRadius | number | -        | Radius der Ecken        | Nur bei gaugeType='linear' |
+| Field Name              | Type   | Default | Description           | Condition                    |
+| ----------------------- | ------ | ------- | --------------------- | ---------------------------- |
+| linearGaugeBorderShadow | text   | -       | Shadow for the border | Only with gaugeType='linear' |
+| linearGaugeBorderWidth  | number | -       | Width of the border   | Only with gaugeType='linear' |
+| linearGaugeBorderRadius | number | -       | Radius of corners     | Only with gaugeType='linear' |
 
 ### Progress Bar
 
-| Feldname                           | Typ    | Standard | Beschreibung          | Bedingung                  |
-| ---------------------------------- | ------ | -------- | --------------------- | -------------------------- |
-| linearGaugeBarProgressTopPosition  | text   | -        | Position von oben     | Nur bei gaugeType='linear' |
-| linearGaugeBarProgressHeight       | text   | -        | Höhe der Progress-Bar | Nur bei gaugeType='linear' |
-| linearGaugeBarProgressBorderRadius | number | -        | Radius der Ecken      | Nur bei gaugeType='linear' |
+| Field Name                         | Type   | Default | Description            | Condition                    |
+| ---------------------------------- | ------ | ------- | ---------------------- | ---------------------------- |
+| linearGaugeBarProgressTopPosition  | text   | -       | Position from top      | Only with gaugeType='linear' |
+| linearGaugeBarProgressHeight       | text   | -       | Height of progress bar | Only with gaugeType='linear' |
+| linearGaugeBarProgressBorderRadius | number | -       | Radius of corners      | Only with gaugeType='linear' |
 
 ### Coloring
 
-| Feldname                         | Typ   | Standard | Beschreibung             | Bedingung                  |
-| -------------------------------- | ----- | -------- | ------------------------ | -------------------------- |
-| linearGaugeBarProgressColorStart | color | -        | Startfarbe des Gradients | Nur bei gaugeType='linear' |
-| linearGaugeBarProgressColorEnd   | color | -        | Endfarbe des Gradients   | Nur bei gaugeType='linear' |
-| linearGaugeBackgroundBarColor    | color | -        | Hintergrundfarbe der Bar | Nur bei gaugeType='linear' |
+| Field Name                       | Type  | Default | Description             | Condition                    |
+| -------------------------------- | ----- | ------- | ----------------------- | ---------------------------- |
+| linearGaugeBarProgressColorStart | color | -       | Start color of gradient | Only with gaugeType='linear' |
+| linearGaugeBarProgressColorEnd   | color | -       | End color of gradient   | Only with gaugeType='linear' |
+| linearGaugeBackgroundBarColor    | color | -       | Background color of bar | Only with gaugeType='linear' |
 
 ### Element Positioning
 
-| Feldname                          | Typ  | Standard | Beschreibung                   | Bedingung                  |
-| --------------------------------- | ---- | -------- | ------------------------------ | -------------------------- |
-| linearGaugeIconVerticalPosition   | text | -        | Vertikale Position des Icons   | Nur bei gaugeType='linear' |
-| linearGaugeIconHorizontalPosition | text | -        | Horizontale Position des Icons | Nur bei gaugeType='linear' |
-| linearGaugeValueTop               | text | -        | Position des Werts von oben    | Nur bei gaugeType='linear' |
+| Field Name                        | Type | Default | Description                 | Condition                    |
+| --------------------------------- | ---- | ------- | --------------------------- | ---------------------------- |
+| linearGaugeIconVerticalPosition   | text | -       | Vertical position of icon   | Only with gaugeType='linear' |
+| linearGaugeIconHorizontalPosition | text | -       | Horizontal position of icon | Only with gaugeType='linear' |
+| linearGaugeValueTop               | text | -       | Position of value from top  | Only with gaugeType='linear' |
 
 ### Ticks Bar
 
-| Feldname               | Typ    | Standard | Beschreibung            | Bedingung                  |
-| ---------------------- | ------ | -------- | ----------------------- | -------------------------- |
-| linearGaugeTicksCount  | number | -        | Anzahl der Markierungen | Nur bei gaugeType='linear' |
-| linearGaugeTicksHeight | text   | -        | Höhe der Markierungen   | Nur bei gaugeType='linear' |
-| linearGaugeTicksWidth  | text   | -        | Breite der Markierungen | Nur bei gaugeType='linear' |
-| linearGaugeTicksColor  | color  | -        | Farbe der Markierungen  | Nur bei gaugeType='linear' |
+| Field Name             | Type   | Default | Description     | Condition                    |
+| ---------------------- | ------ | ------- | --------------- | ---------------------------- |
+| linearGaugeTicksCount  | number | -       | Number of ticks | Only with gaugeType='linear' |
+| linearGaugeTicksHeight | text   | -       | Height of ticks | Only with gaugeType='linear' |
+| linearGaugeTicksWidth  | text   | -       | Width of ticks  | Only with gaugeType='linear' |
+| linearGaugeTicksColor  | color  | -       | Color of ticks  | Only with gaugeType='linear' |
 
-## Radial Gauge Einstellungen
+## Radial Gauge Settings
 
 ### Ticks Bar
 
-| Feldname                       | Typ    | Standard | Beschreibung                    | Bedingung                  |
-| ------------------------------ | ------ | -------- | ------------------------------- | -------------------------- |
-| radialGaugeStartAngle          | number | 135      | Startwinkel (Grad)              | Nur bei gaugeType='radial' |
-| radialGaugeTicksCount          | number | -        | Anzahl der Markierungen         | Nur bei gaugeType='radial' |
-| radialGaugeTicksLength         | text   | -        | Länge der Markierungen          | Nur bei gaugeType='radial' |
-| radialGaugeTicksWidth          | text   | -        | Breite der Markierungen         | Nur bei gaugeType='radial' |
-| radialGaugeTicksColor          | color  | -        | Farbe der Markierungen          | Nur bei gaugeType='radial' |
-| radialGaugeTicksLabelsFontSize | text   | -        | Schriftgröße der Beschriftungen | Nur bei gaugeType='radial' |
-| radialGaugeTicksLabelsColor    | color  | -        | Farbe der Beschriftungen        | Nur bei gaugeType='radial' |
+| Field Name                     | Type   | Default | Description           | Condition                    |
+| ------------------------------ | ------ | ------- | --------------------- | ---------------------------- |
+| radialGaugeStartAngle          | number | 135     | Start angle (degrees) | Only with gaugeType='radial' |
+| radialGaugeTicksCount          | number | -       | Number of ticks       | Only with gaugeType='radial' |
+| radialGaugeTicksLength         | text   | -       | Length of ticks       | Only with gaugeType='radial' |
+| radialGaugeTicksWidth          | text   | -       | Width of ticks        | Only with gaugeType='radial' |
+| radialGaugeTicksColor          | color  | -       | Color of ticks        | Only with gaugeType='radial' |
+| radialGaugeTicksLabelsFontSize | text   | -       | Font size of labels   | Only with gaugeType='radial' |
+| radialGaugeTicksLabelsColor    | color  | -       | Color of labels       | Only with gaugeType='radial' |
 
 ### Needle
 
-| Feldname                     | Typ      | Standard | Beschreibung                | Bedingung                  |
-| ---------------------------- | -------- | -------- | --------------------------- | -------------------------- |
-| radialGaugeNeedleType        | select   | 'arrow'  | Typ der Nadel (arrow, line) | Nur bei gaugeType='radial' |
-| radialGaugeNeedleWidth       | text     | -        | Breite der Nadel            | Nur bei gaugeType='radial' |
-| radialGaugeNeedleStart       | number   | -        | Startpunkt der Nadel (%)    | Nur bei gaugeType='radial' |
-| radialGaugeNeedleEnd         | number   | -        | Endpunkt der Nadel (%)      | Nur bei gaugeType='radial' |
-| radialGaugeNeedleCircleSize  | number   | -        | Größe des Nadel-Kreises     | Nur bei gaugeType='radial' |
-| radialGaugeNeedleCircleOuter | checkbox | false    | Äußerer Kreis               | Nur bei gaugeType='radial' |
-| radialGaugeNeedleCircleInner | checkbox | false    | Innerer Kreis               | Nur bei gaugeType='radial' |
+| Field Name                   | Type     | Default | Description                  | Condition                    |
+| ---------------------------- | -------- | ------- | ---------------------------- | ---------------------------- |
+| radialGaugeNeedleType        | select   | 'arrow' | Type of needle (arrow, line) | Only with gaugeType='radial' |
+| radialGaugeNeedleWidth       | text     | -       | Width of needle              | Only with gaugeType='radial' |
+| radialGaugeNeedleStart       | number   | -       | Start point of needle (%)    | Only with gaugeType='radial' |
+| radialGaugeNeedleEnd         | number   | -       | End point of needle (%)      | Only with gaugeType='radial' |
+| radialGaugeNeedleCircleSize  | number   | -       | Size of needle circle        | Only with gaugeType='radial' |
+| radialGaugeNeedleCircleOuter | checkbox | false   | Outer circle                 | Only with gaugeType='radial' |
+| radialGaugeNeedleCircleInner | checkbox | false   | Inner circle                 | Only with gaugeType='radial' |
 
 ### Coloring
 
-| Feldname                          | Typ   | Standard | Beschreibung              | Bedingung                  |
-| --------------------------------- | ----- | -------- | ------------------------- | -------------------------- |
-| radialGaugeBarProgressColor       | color | -        | Farbe der Progress-Bar    | Nur bei gaugeType='radial' |
-| radialGaugeBackgroundBarColor     | color | -        | Hintergrundfarbe der Bar  | Nur bei gaugeType='radial' |
-| radialGaugeNeedleColor            | color | -        | Farbe der Nadel           | Nur bei gaugeType='radial' |
-| radialGaugeNeedleCircleOuterColor | color | -        | Farbe des äußeren Kreises | Nur bei gaugeType='radial' |
-| radialGaugeNeedleCircleInnerColor | color | -        | Farbe des inneren Kreises | Nur bei gaugeType='radial' |
+| Field Name                        | Type  | Default | Description             | Condition                    |
+| --------------------------------- | ----- | ------- | ----------------------- | ---------------------------- |
+| radialGaugeBarProgressColor       | color | -       | Color of progress bar   | Only with gaugeType='radial' |
+| radialGaugeBackgroundBarColor     | color | -       | Background color of bar | Only with gaugeType='radial' |
+| radialGaugeNeedleColor            | color | -       | Color of needle         | Only with gaugeType='radial' |
+| radialGaugeNeedleCircleOuterColor | color | -       | Color of outer circle   | Only with gaugeType='radial' |
+| radialGaugeNeedleCircleInnerColor | color | -       | Color of inner circle   | Only with gaugeType='radial' |
 
 ### Animation
 
-| Feldname                     | Typ      | Standard | Beschreibung                                      | Bedingung                                               |
-| ---------------------------- | -------- | -------- | ------------------------------------------------- | ------------------------------------------------------- |
-| radialGaugeAnimated          | checkbox | true     | Animation aktivieren                              | Nur bei gaugeType='radial'                              |
-| radialGaugeAnimationDuration | number   | 1000     | Dauer der Animation (ms)                          | Nur bei gaugeType='radial' und radialGaugeAnimated=true |
-| radialGaugeAnimationRule     | select   | 'linear' | Animation-Verlauf (linear, easeIn, easeOut, etc.) | Nur bei gaugeType='radial' und radialGaugeAnimated=true |
+| Field Name                   | Type     | Default  | Description                                      | Condition                                                 |
+| ---------------------------- | -------- | -------- | ------------------------------------------------ | --------------------------------------------------------- |
+| radialGaugeAnimated          | checkbox | true     | Enable animation                                 | Only with gaugeType='radial'                              |
+| radialGaugeAnimationDuration | number   | 1000     | Duration of animation (ms)                       | Only with gaugeType='radial' and radialGaugeAnimated=true |
+| radialGaugeAnimationRule     | select   | 'linear' | Animation easing (linear, easeIn, easeOut, etc.) | Only with gaugeType='radial' and radialGaugeAnimated=true |
 
-## Gemeinsame Einstellungen
+## Common Settings
 
 ### Fonts
 
-| Feldname           | Typ   | Standard | Beschreibung           | Bedingung |
-| ------------------ | ----- | -------- | ---------------------- | --------- |
-| gaugeFontFamily    | text  | -        | Schriftart             | -         |
-| gaugeValueFontSize | text  | -        | Schriftgröße des Werts | -         |
-| gaugeValueColor    | color | -        | Farbe des Werts        | -         |
+| Field Name         | Type  | Default | Description        | Condition |
+| ------------------ | ----- | ------- | ------------------ | --------- |
+| gaugeFontFamily    | text  | -       | Font family        | -         |
+| gaugeValueFontSize | text  | -       | Font size of value | -         |
+| gaugeValueColor    | color | -       | Color of value     | -         |
 
 ### Value Box
 
-| Feldname                  | Typ    | Standard | Beschreibung     | Bedingung |
-| ------------------------- | ------ | -------- | ---------------- | --------- |
-| gaugeValueBoxStroke       | text   | -        | Rahmenbreite     | -         |
-| gaugeValueBoxStrokeColor  | color  | -        | Rahmenfarbe      | -         |
-| gaugeValueBoxBackground   | color  | -        | Hintergrundfarbe | -         |
-| gaugeValueBoxBorderRadius | number | -        | Eckenradius      | -         |
-| gaugeValueBoxWidth        | text   | -        | Breite           | -         |
-| gaugeValueBoxPadding      | text   | -        | Innenabstand     | -         |
+| Field Name                | Type   | Default | Description      | Condition |
+| ------------------------- | ------ | ------- | ---------------- | --------- |
+| gaugeValueBoxStroke       | text   | -       | Border width     | -         |
+| gaugeValueBoxStrokeColor  | color  | -       | Border color     | -         |
+| gaugeValueBoxBackground   | color  | -       | Background color | -         |
+| gaugeValueBoxBorderRadius | number | -       | Corner radius    | -         |
+| gaugeValueBoxWidth        | text   | -       | Width            | -         |
+| gaugeValueBoxPadding      | text   | -       | Inner padding    | -         |
 
-## Gauge-Typen
-
-### Linear Gauge
-
-*   Horizontaler Fortschrittsbalken
-*   Progress-Bar zeigt aktuellen Wert
-*   Ticks (Markierungen) optional
-*   Icon und Wert frei positionierbar
-*   Gradient-Farben für Progress-Bar
-*   Moderne, flache Darstellung
-
-### Radial Gauge
-
-*   Kreisförmiges Instrument (Tacho-Stil)
-*   Nadel zeigt auf aktuellen Wert
-*   Konfigurierbare Winkel (Standard: 135° bis 135° = 270° Bogen)
-*   Ticks mit Beschriftungen
-*   Animierte Nadel-Bewegung
-*   Klassische Instrument-Darstellung
-
-## Styling-Optionen
-
-### Farben
-
-*   **Gradient**: Linear Gauge unterstützt Farbverläufe (Start → End)
-*   **Feste Farbe**: Radial Gauge mit einfarbiger Progress-Bar
-*   **Hintergrund**: Separate Farbe für nicht-ausgefüllten Bereich
-*   **Ticks**: Eigene Farbe für Markierungen und Beschriftungen
-
-### Schriftarten
-
-*   Globale Schriftart über `gaugeFontFamily`
-*   Wert-Schriftgröße über `gaugeValueFontSize`
-*   Tick-Beschriftungen (nur Radial) separat konfigurierbar
-
-### Animationen
-
-*   Nur für Radial Gauge verfügbar
-*   Verschiedene Easing-Funktionen (linear, easeIn, easeOut, bounce, etc.)
-*   Konfigurierbare Dauer
-
-## Anwendungsbeispiele
+## Gauge Types
 
 ### Linear Gauge
 
-*   **Batteriestand**: 0-100%, Gradient grün→gelb→rot
-*   **Lautstärke**: 0-100%, Icon links, Wert rechts
-*   **Download-Fortschritt**: 0-100%, Ticks bei 25/50/75
-*   **Füllstand**: 0-100%, vertikale Orientierung möglich via CSS
+*   Horizontal progress bar
+*   Progress bar shows current value
+*   Ticks (marks) optional
+*   Icon and value freely positionable
+*   Gradient colors for progress bar
+*   Modern, flat design
 
 ### Radial Gauge
 
-*   **Temperatur**: -20°C bis 40°C, Nadel animiert
-*   **Geschwindigkeit**: 0-200 km/h, Tacho-Stil
-*   **Leistung**: 0-3000W, Ticks alle 500W
-*   **Luftfeuchtigkeit**: 0-100%, Nadel mit Kreis-Basis
+*   Circular instrument (speedometer style)
+*   Needle points to current value
+*   Configurable angles (default: 135° to 135° = 270° arc)
+*   Ticks with labels
+*   Animated needle movement
+*   Classic instrument display
+
+## Styling Options
+
+### Colors
+
+*   **Gradient**: Linear gauge supports color gradients (start → end)
+*   **Solid Color**: Radial gauge with single-color progress bar
+*   **Background**: Separate color for unfilled area
+*   **Ticks**: Own color for marks and labels
+
+### Fonts
+
+*   Global font via `gaugeFontFamily`
+*   Value font size via `gaugeValueFontSize`
+*   Tick labels (radial only) separately configurable
+
+### Animations
+
+*   Only available for radial gauge
+*   Various easing functions (linear, easeIn, easeOut, bounce, etc.)
+*   Configurable duration
+
+## Use Cases
+
+### Linear Gauge
+
+*   **Battery Level**: 0-100%, gradient green→yellow→red
+*   **Volume**: 0-100%, icon left, value right
+*   **Download Progress**: 0-100%, ticks at 25/50/75
+*   **Fill Level**: 0-100%, vertical orientation possible via CSS
+
+### Radial Gauge
+
+*   **Temperature**: -20°C to 40°C, animated needle
+*   **Speed**: 0-200 km/h, speedometer style
+*   **Power**: 0-3000W, ticks every 500W
+*   **Humidity**: 0-100%, needle with circle base

@@ -2,105 +2,105 @@
 
 ![ButtonGroup Widget](img/collection-button-group.png)
 
-## Beschreibung
+## Description
 
-Das ButtonGroup Widget stellt mehrere Werte als Button-Gruppe dar. Es unterstützt verschiedene Datentypen und bietet flexible Styling-Optionen.
+The ButtonGroup Widget displays multiple values as a button group. It supports various data types and offers flexible styling options.
 
-## Einstellungshierarchie
+## Settings Hierarchy
 
-Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
+This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
 
-Die Widget-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
+The widget-specific settings override the more general settings.
 
-## Widget-spezifische Einstellungen
+## Widget-Specific Settings
 
-| Feldname               | Typ    | Standard     | Beschreibung                     | Bedingung |
-| ---------------------- | ------ | ------------ | -------------------------------- | --------- |
-| buttonGroupVariant     | select | 'contained'  | Darstellungsvariante der Buttons | -         |
-| buttonGroupOrientation | select | 'horizontal' | Ausrichtung der Button-Gruppe    | -         |
-| buttonGroupColor       | select | 'primary'    | Farbschema der Buttons           | -         |
+| Field Name             | Type   | Default      | Description                     | Condition |
+| ---------------------- | ------ | ------------ | ------------------------------- | --------- |
+| buttonGroupVariant     | select | 'contained'  | Display variant of the buttons  | -         |
+| buttonGroupOrientation | select | 'horizontal' | Orientation of the button group | -         |
+| buttonGroupColor       | select | 'primary'    | Color scheme of the buttons     | -         |
 
-## Varianten
+## Variants
 
-### Contained (Standard)
+### Contained (Default)
 
-*   Vollflächige Buttons mit Hintergrundfarbe
-*   Klare visuelle Trennung zwischen Buttons
-*   Empfohlen für primäre Aktionen
+*   Full-surface buttons with background color
+*   Clear visual separation between buttons
+*   Recommended for primary actions
 
 ### Outlined
 
-*   Buttons mit Rahmen, transparentem Hintergrund
-*   Weniger visuelles Gewicht als Contained
-*   Empfohlen für sekundäre Aktionen
+*   Buttons with border, transparent background
+*   Less visual weight than Contained
+*   Recommended for secondary actions
 
 ### Text
 
-*   Minimalistisch, nur Text ohne Hintergrund oder Rahmen
-*   Geringste visuelle Priorität
-*   Empfohlen für tertiäre Aktionen oder dichte Layouts
+*   Minimalist, text only without background or border
+*   Lowest visual priority
+*   Recommended for tertiary actions or dense layouts
 
-## Orientierung
+## Orientation
 
-### Horizontal (Standard)
+### Horizontal (Default)
 
-*   Buttons werden nebeneinander angeordnet (von links nach rechts)
-*   Platzsparend in der Höhe
-*   Standard für die meisten Anwendungsfälle
+*   Buttons are arranged side by side (left to right)
+*   Space-saving in height
+*   Default for most use cases
 
-### Vertikal
+### Vertical
 
-*   Buttons werden untereinander angeordnet (von oben nach unten)
-*   Platzsparend in der Breite
-*   Gut für schmale Layouts oder viele Optionen
+*   Buttons are arranged one below the other (top to bottom)
+*   Space-saving in width
+*   Good for narrow layouts or many options
 
-## Farbschemata
+## Color Schemes
 
-Die Farbe der Buttons kann über `buttonGroupColor` gesteuert werden:
+The color of the buttons can be controlled via `buttonGroupColor`:
 
-*   **Primary**: Primärfarbe des Themes (Standard)
-*   **Secondary**: Sekundärfarbe des Themes
-*   **Success**: Grün für erfolgreiche/positive Aktionen
-*   **Error**: Rot für fehlerhafte/negative Aktionen
-*   **Warning**: Orange/Gelb für Warnungen
-*   **Info**: Blau für Informationen
+*   **Primary**: Primary color of the theme (default)
+*   **Secondary**: Secondary color of the theme
+*   **Success**: Green for successful/positive actions
+*   **Error**: Red for erroneous/negative actions
+*   **Warning**: Orange/Yellow for warnings
+*   **Info**: Blue for information
 
-## Datentypen
+## Data Types
 
-Das ButtonGroup Widget unterstützt verschiedene Datentypen:
+The ButtonGroup Widget supports various data types:
 
 ### Boolean
 
-*   Zwei Buttons: true und false
-*   Typische Anwendung: Ein/Aus, Ja/Nein
+*   Two buttons: true and false
+*   Typical application: On/Off, Yes/No
 
 ### Number
 
-*   Mehrere Buttons für numerische Werte
-*   Beispiel: Lüfterstufen (0, 1, 2, 3)
+*   Multiple buttons for numeric values
+*   Example: Fan speeds (0, 1, 2, 3)
 
 ### String
 
-*   Mehrere Buttons für Textwerte
-*   Beispiel: Modi (Auto, Manuell, Eco, Comfort)
+*   Multiple buttons for text values
+*   Example: Modes (Auto, Manual, Eco, Comfort)
 
 ### Mixed
 
-*   Beliebige Werte
-*   Flexible Anwendung für verschiedene Datentypen
+*   Any values
+*   Flexible application for different data types
 
-## Value-spezifische Einstellungen
+## Value-Specific Settings
 
-Für jeden Button (Wert) können individuelle Einstellungen vorgenommen werden:
+Individual settings can be made for each button (value):
 
-*   Icon (groß und klein)
-*   Farben (Icon, Text, Hintergrund)
+*   Icon (large and small)
+*   Colors (icon, text, background)
 *   Header/Footer
-*   Alle Common-Felder mit Suffix (z.B. icon1, backgroundColor2, ...)
+*   All Common fields with suffix (e.g., icon1, backgroundColor2, ...)
 
-## Anwendungsbeispiele
+## Use Cases
 
-*   **Lüfterstufen**: 0, 1, 2, 3 (horizontal, contained)
-*   **Betriebsmodi**: Auto, Manuell, Eco, Comfort (horizontal, outlined)
-*   **Favoriten**: Auswahl aus vordefinierten Szenen (vertikal, text)
-*   **Lichtszenen**: Lesen, Film, Entspannung, Party (horizontal, contained)
+*   **Fan Speeds**: 0, 1, 2, 3 (horizontal, contained)
+*   **Operating Modes**: Auto, Manual, Eco, Comfort (horizontal, outlined)
+*   **Favorites**: Selection from predefined scenes (vertical, text)
+*   **Light Scenes**: Reading, Movie, Relaxation, Party (horizontal, contained)

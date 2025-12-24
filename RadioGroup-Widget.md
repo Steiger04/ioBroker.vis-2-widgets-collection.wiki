@@ -2,107 +2,107 @@
 
 ![RadioGroup Widget](img/collection-radio-group.png)
 
-## Beschreibung
+## Description
 
-Das RadioGroup Widget stellt mehrere Werte als Radio-Buttons dar. Alle Optionen sind gleichzeitig sichtbar, was die Auswahl erleichtert.
+The RadioGroup Widget displays multiple values as radio buttons. All options are simultaneously visible, making selection easier.
 
-## Einstellungshierarchie
+## Settings Hierarchy
 
-Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
+This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
 
-Die Widget-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
+The widget-specific settings override the more general settings.
 
-## Widget-spezifische Einstellungen
+## Widget-Specific Settings
 
-| Feldname                     | Typ      | Standard     | Beschreibung                               | Bedingung           |
-| ---------------------------- | -------- | ------------ | ------------------------------------------ | ------------------- |
-| radioOrientation             | select   | 'horizontal' | Ausrichtung der Radio-Gruppe               | -                   |
-| radioGroupUncheckedIconColor | color    | -            | Farbe der nicht ausgewählten Radio-Buttons | -                   |
-| onlyDisplay                  | checkbox | false        | Nur Anzeige (keine Schreibrechte auf OID)  | Nur wenn write=true |
+| Field Name                   | Type     | Default      | Description                                | Condition            |
+| ---------------------------- | -------- | ------------ | ------------------------------------------ | -------------------- |
+| radioOrientation             | select   | 'horizontal' | Orientation of the radio group             | -                    |
+| radioGroupUncheckedIconColor | color    | -            | Color of unselected radio buttons          | -                    |
+| onlyDisplay                  | checkbox | false        | Display only (no write permissions on OID) | Only when write=true |
 
-## Orientierung
+## Orientation
 
-### Horizontal (Standard)
+### Horizontal (Default)
 
-*   Radio-Buttons werden nebeneinander angeordnet (von links nach rechts)
-*   Platzsparend in der Höhe
-*   Gut für 2-4 Optionen
-*   Kompakte Darstellung
+*   Radio buttons are arranged side by side (left to right)
+*   Space-saving in height
+*   Good for 2-4 options
+*   Compact display
 
-### Vertikal
+### Vertical
 
-*   Radio-Buttons werden untereinander angeordnet (von oben nach unten)
-*   Platzsparend in der Breite
-*   Gut für mehr als 4 Optionen oder lange Beschriftungen
-*   Übersichtliche Darstellung
+*   Radio buttons are arranged one below the other (top to bottom)
+*   Space-saving in width
+*   Good for more than 4 options or long labels
+*   Clear display
 
-## Icon-Farben
+## Icon Colors
 
-### Ausgewählter Radio-Button
+### Selected Radio Button
 
-*   Wird in der Primärfarbe oder einer benutzerdefinierten Farbe angezeigt
-*   Gesteuert über Common-Einstellungen oder value-spezifische Einstellungen
+*   Displayed in the primary color or a custom color
+*   Controlled via Common settings or value-specific settings
 
-### Nicht ausgewählte Radio-Buttons
+### Unselected Radio Buttons
 
-*   Farbe über `radioGroupUncheckedIconColor` einstellbar
-*   Standard: Grau/Deaktiviert-Farbe des Themes
-*   Hilft bei der visuellen Unterscheidung
+*   Color adjustable via `radioGroupUncheckedIconColor`
+*   Default: Gray/disabled color of the theme
+*   Helps with visual distinction
 
-## Datentypen
+## Data Types
 
-Das RadioGroup Widget unterstützt verschiedene Datentypen:
+The RadioGroup Widget supports various data types:
 
 ### Boolean
 
-*   Zwei Radio-Buttons: true und false
-*   Alternative zu Switch/Checkbox mit expliziter Beschriftung
-*   Typische Anwendung: Ja/Nein-Fragen
+*   Two radio buttons: true and false
+*   Alternative to Switch/Checkbox with explicit labeling
+*   Typical application: Yes/No questions
 
 ### Number
 
-*   Mehrere Radio-Buttons für numerische Werte
-*   Beispiel: Lüfterstufen (0, 1, 2, 3)
-*   Gut für diskrete Werte mit klarer Bedeutung
+*   Multiple radio buttons for numeric values
+*   Example: Fan speeds (0, 1, 2, 3)
+*   Good for discrete values with clear meaning
 
 ### String
 
-*   Mehrere Radio-Buttons für Textwerte
-*   Beispiel: Betriebsmodi (Auto, Manuell, Eco, Comfort)
-*   Standard-Anwendungsfall
+*   Multiple radio buttons for text values
+*   Example: Operating modes (Auto, Manual, Eco, Comfort)
+*   Standard use case
 
 ### Mixed
 
-*   Mehrere Radio-Buttons für beliebige Werte
-*   Flexible Anwendung für verschiedene Datentypen
+*   Multiple radio buttons for any values
+*   Flexible application for different data types
 
-## Value-spezifische Einstellungen
+## Value-Specific Settings
 
-Für jeden Radio-Button (Wert) können individuelle Einstellungen vorgenommen werden:
+Individual settings can be made for each radio button (value):
 
-*   Icon (groß und klein)
-*   Text (Header, Footer als Label)
-*   Farben (Icon, Text)
-*   Alle Common-Felder mit Suffix (z.B. icon1, header2, ...)
+*   Icon (large and small)
+*   Text (header, footer as label)
+*   Colors (icon, text)
+*   All Common fields with suffix (e.g., icon1, header2, ...)
 
-**Hinweis:** Der Header wird typischerweise als Label für den Radio-Button verwendet.
+**Note:** The header is typically used as the label for the radio button.
 
-## Anwendungsbeispiele
+## Use Cases
 
-*   **Heizmodus**: Auto, Heizen, Kühlen, Eco (vertikal)
-*   **Lichtszenen**: Lesen, Film, Party, Entspannung (horizontal)
-*   **Priorität**: Niedrig, Mittel, Hoch (horizontal)
-*   **Wochentag-Auswahl**: Mo, Di, Mi, Do, Fr, Sa, So (horizontal)
-*   **Zahlungsart**: Kreditkarte, PayPal, Rechnung, Vorkasse (vertikal)
+*   **Heating Mode**: Auto, Heat, Cool, Eco (vertical)
+*   **Light Scenes**: Reading, Movie, Party, Relaxation (horizontal)
+*   **Priority**: Low, Medium, High (horizontal)
+*   **Weekday Selection**: Mon, Tue, Wed, Thu, Fri, Sat, Sun (horizontal)
+*   **Payment Method**: Credit Card, PayPal, Invoice, Prepayment (vertical)
 
-## Vorteile gegenüber Select
+## Advantages over Select
 
-*   **Alle Optionen sichtbar**: Keine Interaktion nötig, um Optionen zu sehen
-*   **Schnellere Auswahl**: Ein Klick genügt
-*   **Bessere Übersicht**: Besonders bei 2-5 Optionen
-*   **Icons möglich**: Visuelle Unterstützung bei jeder Option
+*   **All options visible**: No interaction needed to see options
+*   **Faster selection**: One click is enough
+*   **Better overview**: Especially with 2-5 options
+*   **Icons possible**: Visual support for each option
 
-## Nachteile gegenüber Select
+## Disadvantages over Select
 
-*   **Mehr Platz**: Alle Optionen benötigen Raum
-*   **Nicht für viele Optionen**: Wird unübersichtlich bei >7 Optionen
+*   **More space**: All options require space
+*   **Not for many options**: Becomes cluttered with >7 options
