@@ -1,177 +1,177 @@
-# ioBroker.vis-2 Widget Collection - Benutzerhandbuch
+# ioBroker.vis-2 Widget Collection - User Guide
 
-Willkommen zur Dokumentation der Widget Collection für ioBroker.vis-2. Diese Sammlung bietet professionelle Widgets zur Visualisierung und Steuerung Ihrer Smart Home Geräte.
+Welcome to the documentation for the Widget Collection for ioBroker.vis-2. This collection provides professional widgets for visualizing and controlling your smart home devices.
 
-## Prinzip der Einstellungen
+## Settings Principle
 
-Die Einstellungen folgen einer klaren Hierarchie vom Allgemeinen zum Spezifischen:
+The settings follow a clear hierarchy from general to specific:
 
-1.  **vis-2 Einstellungen** - Immer verfügbar für alle Widgets
-2.  **Common Einstellungen** - Gemeinsame Einstellungen für alle Widgets dieser Sammlung
-3.  **Widget-spezifische Einstellungen** - Spezifisch für den jeweiligen Widget-Typ
-4.  **Value-spezifische Einstellungen** - Individuelle Einstellungen pro Wert (falls mehrere Werte definiert)
+1.  **vis-2 Settings** - Always available for all widgets
+2.  **Common Settings** - Shared settings for all widgets in this collection
+3.  **Widget-specific Settings** - Specific to the respective widget type
+4.  **Value-specific Settings** - Individual settings per value (if multiple values are defined)
 
-**Wichtig:** Spezifischere Einstellungen überschreiben immer allgemeinere Einstellungen.
+**Important:** More specific settings always override more general settings.
 
-## vis-2 Einstellungen (immer verfügbar)
+## vis-2 Settings (always available)
 
-Diese Einstellungen sind für alle vis-2 Widgets verfügbar und können über den Eigenschafts-Editor konfiguriert werden.
+These settings are available for all vis-2 widgets and can be configured via the property editor.
 
-### Allgemein (CSS Common)
+### General (CSS Common)
 
-| Eigenschaft | Beschreibung                                                  |
-| ----------- | ------------------------------------------------------------- |
-| Position    | Left, Top, Right, Bottom (absolute Positionierung)            |
-| Größe       | Width, Height (Breite und Höhe)                               |
-| Z-Index     | Stapelreihenfolge der Elemente                                |
-| Overflow    | Verhalten bei Inhaltsüberlauf (visible, hidden, scroll, auto) |
-| Cursor      | Mauszeiger-Stil                                               |
-| Transform   | CSS-Transformationen (rotate, scale, translate, etc.)         |
-| Opacity     | Transparenz (0-1)                                             |
+| Property  | Description                                                  |
+| --------- | ------------------------------------------------------------ |
+| Position  | Left, Top, Right, Bottom (absolute positioning)              |
+| Size      | Width, Height                                                |
+| Z-Index   | Stacking order of elements                                   |
+| Overflow  | Behavior on content overflow (visible, hidden, scroll, auto) |
+| Cursor    | Mouse cursor style                                           |
+| Transform | CSS transformations (rotate, scale, translate, etc.)         |
+| Opacity   | Transparency (0-1)                                           |
 
 ### Font & Text (CSS Font Text)
 
-| Eigenschaft    | Beschreibung                                   |
-| -------------- | ---------------------------------------------- |
-| Font Family    | Schriftart                                     |
-| Font Size      | Schriftgröße                                   |
-| Font Style     | Schriftstil (normal, italic, oblique)          |
-| Font Weight    | Schriftstärke (normal, bold, 100-900)          |
-| Color          | Textfarbe                                      |
-| Text Align     | Textausrichtung (left, center, right, justify) |
-| Line Height    | Zeilenhöhe                                     |
-| Letter Spacing | Buchstabenabstand                              |
-| Text Shadow    | Textschatten                                   |
+| Property       | Description                                   |
+| -------------- | --------------------------------------------- |
+| Font Family    | Font family                                   |
+| Font Size      | Font size                                     |
+| Font Style     | Font style (normal, italic, oblique)          |
+| Font Weight    | Font weight (normal, bold, 100-900)           |
+| Color          | Text color                                    |
+| Text Align     | Text alignment (left, center, right, justify) |
+| Line Height    | Line height                                   |
+| Letter Spacing | Letter spacing                                |
+| Text Shadow    | Text shadow                                   |
 
-### Hintergrund (CSS Background)
+### Background (CSS Background)
 
-| Eigenschaft           | Beschreibung                                                              |
-| --------------------- | ------------------------------------------------------------------------- |
-| Background Color      | Hintergrundfarbe                                                          |
-| Background Image      | Hintergrundbild (URL)                                                     |
-| Background Position   | Position des Hintergrundbilds                                             |
-| Background Size       | Größe des Hintergrundbilds (auto, cover, contain, custom)                 |
-| Background Repeat     | Wiederholung des Hintergrundbilds (repeat, no-repeat, repeat-x, repeat-y) |
-| Background Attachment | Scroll-Verhalten (scroll, fixed, local)                                   |
+| Property              | Description                                                            |
+| --------------------- | ---------------------------------------------------------------------- |
+| Background Color      | Background color                                                       |
+| Background Image      | Background image (URL)                                                 |
+| Background Position   | Position of background image                                           |
+| Background Size       | Size of background image (auto, cover, contain, custom)                |
+| Background Repeat     | Repetition of background image (repeat, no-repeat, repeat-x, repeat-y) |
+| Background Attachment | Scroll behavior (scroll, fixed, local)                                 |
 
-### Ränder (CSS Border)
+### Borders (CSS Border)
 
-| Eigenschaft   | Beschreibung                                                                   |
-| ------------- | ------------------------------------------------------------------------------ |
-| Border Width  | Rahmenbreite (top, right, bottom, left)                                        |
-| Border Style  | Rahmenstil (none, solid, dashed, dotted, double, groove, ridge, inset, outset) |
-| Border Color  | Rahmenfarbe                                                                    |
-| Border Radius | Eckenradius (top-left, top-right, bottom-right, bottom-left)                   |
+| Property      | Description                                                                      |
+| ------------- | -------------------------------------------------------------------------------- |
+| Border Width  | Border width (top, right, bottom, left)                                          |
+| Border Style  | Border style (none, solid, dashed, dotted, double, groove, ridge, inset, outset) |
+| Border Color  | Border color                                                                     |
+| Border Radius | Corner radius (top-left, top-right, bottom-right, bottom-left)                   |
 
-### Schatten & Abstand (CSS Shadow Padding)
+### Shadow & Padding (CSS Shadow Padding)
 
-| Eigenschaft | Beschreibung                            |
-| ----------- | --------------------------------------- |
-| Box Shadow  | Schatten um das Element                 |
-| Padding     | Innenabstand (top, right, bottom, left) |
+| Property   | Description                              |
+| ---------- | ---------------------------------------- |
+| Box Shadow | Shadow around the element                |
+| Padding    | Inner spacing (top, right, bottom, left) |
 
-### Zeige letzte Änderung
+### Show Last Change
 
-| Eigenschaft      | Beschreibung                                                   |
-| ---------------- | -------------------------------------------------------------- |
-| Object ID        | OID des Zustands, dessen letzte Änderung angezeigt werden soll |
-| Format           | Anzeigeformat der letzten Änderung                             |
-| Interval         | Aktualisierungsintervall                                       |
-| Date/Time Format | Formatierung von Datum und Uhrzeit                             |
+| Property         | Description                                            |
+| ---------------- | ------------------------------------------------------ |
+| Object ID        | OID of the state whose last change should be displayed |
+| Format           | Display format of last change                          |
+| Interval         | Update interval                                        |
+| Date/Time Format | Formatting of date and time                            |
 
-### Signaturbilder
+### Signature Images
 
-| Eigenschaft | Beschreibung               |
-| ----------- | -------------------------- |
-| Bild OID    | OID für das Signaturbild   |
-| Größe       | Größe des Signaturbilds    |
-| Position    | Position des Signaturbilds |
+| Property  | Description                 |
+| --------- | --------------------------- |
+| Image OID | OID for signature image     |
+| Size      | Size of signature image     |
+| Position  | Position of signature image |
 
-## Common Einstellungen (alle Widgets)
+## Common Settings (all widgets)
 
-Diese Einstellungen sind für alle Widgets der Collection verfügbar.
+These settings are available for all widgets in the collection.
 
 ### Icon
 
-| Feldname    | Typ            | Standard | Beschreibung         |
-| ----------- | -------------- | -------- | -------------------- |
-| icon        | image          | -        | Großes Icon (Bild)   |
-| iconSmall   | icon64         | -        | Kleines Icon (SVG)   |
-| iconSize    | slider (1-500) | -        | Icon-Größe in Pixel  |
-| iconColor   | color          | -        | Icon-Farbe           |
-| iconXOffset | text           | 0px      | Horizontaler Versatz |
-| iconYOffset | text           | 0px      | Vertikaler Versatz   |
+| Field Name  | Type           | Default | Description         |
+| ----------- | -------------- | ------- | ------------------- |
+| icon        | image          | -       | Large icon (image)  |
+| iconSmall   | icon64         | -       | Small icon (SVG)    |
+| iconSize    | slider (1-500) | -       | Icon size in pixels |
+| iconColor   | color          | -       | Icon color          |
+| iconXOffset | text           | 0px     | Horizontal offset   |
+| iconYOffset | text           | 0px     | Vertical offset     |
 
 ### Header
 
-| Feldname     | Typ      | Standard | Beschreibung         |
-| ------------ | -------- | -------- | -------------------- |
-| noHeader     | checkbox | false    | Kein Header anzeigen |
-| noHeaderIcon | checkbox | false    | Kein Icon im Header  |
-| header       | text     | -        | Header-Text          |
-| headerSize   | slider   | -        | Header-Schriftgröße  |
+| Field Name   | Type     | Default | Description               |
+| ------------ | -------- | ------- | ------------------------- |
+| noHeader     | checkbox | false   | Don't show header         |
+| noHeaderIcon | checkbox | false   | Don't show icon in header |
+| header       | text     | -       | Header text               |
+| headerSize   | slider   | -       | Header font size          |
 
 ### Value
 
-| Feldname  | Typ    | Standard | Beschreibung       |
-| --------- | ------ | -------- | ------------------ |
-| alias     | text   | -        | Alias für den Wert |
-| value     | text   | -        | Anzuzeigender Wert |
-| valueSize | slider | -        | Wert-Schriftgröße  |
+| Field Name | Type   | Default | Description         |
+| ---------- | ------ | ------- | ------------------- |
+| alias      | text   | -       | Alias for the value |
+| value      | text   | -       | Value to display    |
+| valueSize  | slider | -       | Value font size     |
 
 ### Footer
 
-| Feldname   | Typ      | Standard | Beschreibung         |
-| ---------- | -------- | -------- | -------------------- |
-| noFooter   | checkbox | false    | Kein Footer anzeigen |
-| footer     | text     | -        | Footer-Text          |
-| footerSize | slider   | -        | Footer-Schriftgröße  |
+| Field Name | Type     | Default | Description       |
+| ---------- | -------- | ------- | ----------------- |
+| noFooter   | checkbox | false   | Don't show footer |
+| footer     | text     | -       | Footer text       |
+| footerSize | slider   | -       | Footer font size  |
 
-### Charakteristiken
+### Characteristics
 
-| Feldname      | Typ           | Standard | Beschreibung                    |
-| ------------- | ------------- | -------- | ------------------------------- |
-| noCard        | checkbox      | false    | Keine Card (kein Hintergrund)   |
-| squaredCorner | checkbox      | false    | Eckige Ecken (statt abgerundet) |
-| textColor     | color         | -        | Textfarbe                       |
-| outlined      | checkbox      | false    | Outline-Stil                    |
-| outlinedFrame | checkbox      | false    | Outline für Rahmen              |
-| basePadding   | slider        | -        | Basis-Innenabstand              |
-| baseElevation | slider (0-24) | -        | Material-UI Elevation           |
+| Field Name    | Type          | Default | Description                          |
+| ------------- | ------------- | ------- | ------------------------------------ |
+| noCard        | checkbox      | false   | No card (no background)              |
+| squaredCorner | checkbox      | false   | Squared corners (instead of rounded) |
+| textColor     | color         | -       | Text color                           |
+| outlined      | checkbox      | false   | Outline style                        |
+| outlinedFrame | checkbox      | false   | Outline for frame                    |
+| basePadding   | slider        | -       | Base padding                         |
+| baseElevation | slider (0-24) | -       | Material-UI elevation                |
 
-### Geometrie
+### Geometry
 
-| Feldname | Typ      | Standard | Beschreibung      |
-| -------- | -------- | -------- | ----------------- |
-| square   | checkbox | false    | Quadratische Form |
-| ellipse  | checkbox | false    | Elliptische Form  |
-| circle   | checkbox | false    | Kreisform         |
+| Field Name | Type     | Default | Description      |
+| ---------- | -------- | ------- | ---------------- |
+| square     | checkbox | false   | Square shape     |
+| ellipse    | checkbox | false   | Elliptical shape |
+| circle     | checkbox | false   | Circular shape   |
 
-### Hintergrund
+### Background
 
-| Feldname        | Typ   | Standard | Beschreibung                   |
-| --------------- | ----- | -------- | ------------------------------ |
-| background      | text  | -        | Hintergrund (Gradient möglich) |
-| backgroundColor | color | -        | Hintergrundfarbe               |
+| Field Name      | Type  | Default | Description                    |
+| --------------- | ----- | ------- | ------------------------------ |
+| background      | text  | -       | Background (gradient possible) |
+| backgroundColor | color | -       | Background color               |
 
-### Rahmenhintergrund
+### Frame Background
 
-| Feldname             | Typ   | Standard | Beschreibung                         |
-| -------------------- | ----- | -------- | ------------------------------------ |
-| frameBackground      | text  | -        | Rahmenhintergrund (Gradient möglich) |
-| frameBackgroundColor | color | -        | Rahmen-Hintergrundfarbe              |
+| Field Name           | Type  | Default | Description                          |
+| -------------------- | ----- | ------- | ------------------------------------ |
+| frameBackground      | text  | -       | Frame background (gradient possible) |
+| frameBackgroundColor | color | -       | Frame background color               |
 
-## Widget-Übersicht
+## Widget Overview
 
-Die Widget Collection umfasst folgende Widgets:
+The Widget Collection includes the following widgets:
 
-*   [State Widget](State-Widget) - Anzeige und Steuerung von Zuständen (boolean, number, string, mixed)
-*   [Switch Widget](Switch-Widget) - Schalter für boolesche Werte
-*   [Checkbox Widget](Checkbox-Widget) - Checkbox für boolesche Werte
-*   [Slider Widget](Slider-Widget) - Schieberegler für numerische Werte
-*   [ButtonGroup Widget](ButtonGroup-Widget) - Button-Gruppe für verschiedene Datentypen
-*   [Select Widget](Select-Widget) - Dropdown-Auswahl für verschiedene Datentypen
-*   [RadioGroup Widget](RadioGroup-Widget) - Radio-Gruppe für verschiedene Datentypen
-*   [Dialog Widget](Dialog-Widget) - Dialog zur Anzeige von Views
-*   [Gauge Widget](Gauge-Widget) - Gauge zur Anzeige numerischer Werte (Linear/Radial)
-*   [Light Widget](Light-Widget) - Lichtsteuerung mit Farbauswahl
+*   [State Widget](State-Widget) - Display and control of states (boolean, number, string, mixed)
+*   [Switch Widget](Switch-Widget) - Switch for boolean values
+*   [Checkbox Widget](Checkbox-Widget) - Checkbox for boolean values
+*   [Slider Widget](Slider-Widget) - Slider for numeric values
+*   [ButtonGroup Widget](ButtonGroup-Widget) - Button group for various data types
+*   [Select Widget](Select-Widget) - Dropdown selection for various data types
+*   [RadioGroup Widget](RadioGroup-Widget) - Radio group for various data types
+*   [Dialog Widget](Dialog-Widget) - Dialog for displaying views
+*   [Gauge Widget](Gauge-Widget) - Gauge for displaying numeric values (Linear/Radial)
+*   [Light Widget](Light-Widget) - Light control with color selection

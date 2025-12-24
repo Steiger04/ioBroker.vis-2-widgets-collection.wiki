@@ -2,146 +2,146 @@
 
 ![Dialog Widget](img/collection-dialog.png)
 
-## Beschreibung
+## Description
 
-Das Dialog Widget öffnet ein Overlay-Fenster zur Anzeige einer ausgewählten View. Es ermöglicht komplexe Interaktionen in einem modalen Dialog.
+The Dialog Widget opens an overlay window to display a selected view. It enables complex interactions in a modal dialog.
 
-## Einstellungshierarchie
+## Settings Hierarchy
 
-Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
+This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
 
-Die Widget-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
+The widget-specific settings override the more general settings.
 
-## Widget-spezifische Einstellungen
+## Widget-Specific Settings
 
-### View und Inhalt
+### View and Content
 
-| Feldname            | Typ      | Standard | Beschreibung                                     | Bedingung |
-| ------------------- | -------- | -------- | ------------------------------------------------ | --------- |
-| view                | select   | -        | Auszuwählende View, die im Dialog angezeigt wird | -         |
-| dialogHeaderAsTitle | checkbox | false    | Header als Dialog-Titel verwenden                | -         |
+| Field Name          | Type     | Default | Description                        | Condition |
+| ------------------- | -------- | ------- | ---------------------------------- | --------- |
+| view                | select   | -       | View to be displayed in the dialog | -         |
+| dialogHeaderAsTitle | checkbox | false   | Use header as dialog title         | -         |
 
-### Größeneinstellungen
+### Size Settings
 
-| Feldname      | Typ      | Standard | Beschreibung                 | Bedingung |
-| ------------- | -------- | -------- | ---------------------------- | --------- |
-| dialogWidth   | number   | 80       | Breite des Dialogs           | -         |
-| dialogHeight  | number   | 80       | Höhe des Dialogs             | -         |
-| dialogInPixel | checkbox | false    | Größe in Pixel statt Prozent | -         |
+| Field Name    | Type     | Default | Description                       | Condition |
+| ------------- | -------- | ------- | --------------------------------- | --------- |
+| dialogWidth   | number   | 80      | Width of the dialog               | -         |
+| dialogHeight  | number   | 80      | Height of the dialog              | -         |
+| dialogInPixel | checkbox | false   | Size in pixels instead of percent | -         |
 
-### Close-Button
+### Close Button
 
-| Feldname                | Typ      | Standard | Beschreibung                     | Bedingung                       |
-| ----------------------- | -------- | -------- | -------------------------------- | ------------------------------- |
-| dialogCloseButton       | checkbox | true     | Schließen-Button anzeigen        | -                               |
-| dialogCloseButtonTop    | text     | -        | Position von oben (z.B. "10px")  | Nur wenn dialogCloseButton=true |
-| dialogCloseButtonBottom | text     | -        | Position von unten (z.B. "10px") | Nur wenn dialogCloseButton=true |
-| dialogCloseButtonColor  | color    | -        | Farbe des Schließen-Buttons      | Nur wenn dialogCloseButton=true |
+| Field Name              | Type     | Default | Description                         | Condition                        |
+| ----------------------- | -------- | ------- | ----------------------------------- | -------------------------------- |
+| dialogCloseButton       | checkbox | true    | Show close button                   | -                                |
+| dialogCloseButtonTop    | text     | -       | Position from top (e.g., "10px")    | Only when dialogCloseButton=true |
+| dialogCloseButtonBottom | text     | -       | Position from bottom (e.g., "10px") | Only when dialogCloseButton=true |
+| dialogCloseButtonColor  | color    | -       | Color of the close button           | Only when dialogCloseButton=true |
 
 ### Auto-Close
 
-| Feldname        | Typ    | Standard | Beschreibung                                 | Bedingung |
-| --------------- | ------ | -------- | -------------------------------------------- | --------- |
-| dialogAutoClose | number | -        | Automatisches Schließen nach x Millisekunden | -         |
+| Field Name      | Type   | Default | Description                          | Condition |
+| --------------- | ------ | ------- | ------------------------------------ | --------- |
+| dialogAutoClose | number | -       | Automatic close after x milliseconds | -         |
 
-### OID-Steuerung
+### OID Control
 
-| Feldname | Typ  | Standard | Beschreibung                                                 | Bedingung |
-| -------- | ---- | -------- | ------------------------------------------------------------ | --------- |
-| cid      | text | -        | OID zur Steuerung des Dialogs (true=öffnen, false=schließen) | -         |
+| Field Name | Type | Default | Description                                        | Condition |
+| ---------- | ---- | ------- | -------------------------------------------------- | --------- |
+| cid        | text | -       | OID to control the dialog (true=open, false=close) | -         |
 
-## View-Auswahl
+## View Selection
 
-*   Wähle eine beliebige View aus deinem vis-2 Projekt
-*   Die View wird vollständig im Dialog gerendert
-*   Alle Widgets in der View sind interaktiv
-*   Navigation innerhalb der View ist möglich
+*   Select any view from your vis-2 project
+*   The view is fully rendered in the dialog
+*   All widgets in the view are interactive
+*   Navigation within the view is possible
 
-**Hinweis:** Wähle Views, die für die Dialog-Darstellung optimiert sind (kompakte Layouts).
+**Note:** Choose views optimized for dialog display (compact layouts).
 
-## Größeneinstellungen
+## Size Settings
 
-### Prozent (Standard)
+### Percent (Default)
 
 *   `dialogInPixel = false`
-*   Breite und Höhe als Prozentsatz des Bildschirms
-*   Beispiel: 80% = 80% der Bildschirmbreite/-höhe
-*   Responsiv: Passt sich an verschiedene Bildschirmgrößen an
+*   Width and height as percentage of the screen
+*   Example: 80% = 80% of screen width/height
+*   Responsive: Adapts to different screen sizes
 
 ### Pixel
 
 *   `dialogInPixel = true`
-*   Breite und Höhe in absoluten Pixeln
-*   Beispiel: 800 = 800px Breite
-*   Fixe Größe: Unabhängig von der Bildschirmgröße
+*   Width and height in absolute pixels
+*   Example: 800 = 800px width
+*   Fixed size: Independent of screen size
 
-**Empfehlung:** Nutze Prozent für responsive Designs, Pixel für fixe Layouts.
+**Recommendation:** Use percent for responsive designs, pixels for fixed layouts.
 
-## Close-Button
+## Close Button
 
 ### Position
 
-*   **Top**: Position von oben (z.B. "10px", "5%")
-*   **Bottom**: Position von unten (z.B. "10px", "5%")
-*   Wenn beide leer: Standard-Position (oben rechts)
+*   **Top**: Position from top (e.g., "10px", "5%")
+*   **Bottom**: Position from bottom (e.g., "10px", "5%")
+*   If both empty: Default position (top right)
 
-### Farbe
+### Color
 
-*   Über `dialogCloseButtonColor` einstellbar
-*   Standard: Theme-Farbe (meist schwarz/weiß)
+*   Adjustable via `dialogCloseButtonColor`
+*   Default: Theme color (usually black/white)
 
-### Deaktivieren
+### Disable
 
-*   Setze `dialogCloseButton = false` um den Button zu verstecken
-*   Nutzer kann Dialog dann nur über Auto-Close oder OID schließen
+*   Set `dialogCloseButton = false` to hide the button
+*   User can then only close dialog via auto-close or OID
 
 ## Auto-Close
 
-*   Dialog schließt automatisch nach konfigurierten Millisekunden
-*   Beispiel: 5000 = Dialog schließt nach 5 Sekunden
-*   Nützlich für Benachrichtigungen oder temporäre Anzeigen
-*   Leer lassen für manuelles Schließen
+*   Dialog closes automatically after configured milliseconds
+*   Example: 5000 = dialog closes after 5 seconds
+*   Useful for notifications or temporary displays
+*   Leave empty for manual closing
 
-## OID-Steuerung
+## OID Control
 
-Mit der `cid` (Control ID) kann der Dialog über eine OID gesteuert werden:
+With the `cid` (Control ID), the dialog can be controlled via an OID:
 
-### Dialog öffnen
+### Open Dialog
 
-*   Setze die OID auf `true`
-*   Dialog öffnet sich automatisch
+*   Set the OID to `true`
+*   Dialog opens automatically
 
-### Dialog schließen
+### Close Dialog
 
-*   Setze die OID auf `false`
-*   Dialog schließt sich automatisch
+*   Set the OID to `false`
+*   Dialog closes automatically
 
-**Anwendungsfall:** Öffne Dialog bei bestimmten Ereignissen (z.B. Alarme, Benachrichtigungen)
+**Use Case:** Open dialog on specific events (e.g., alarms, notifications)
 
-**Beispiel:**
+**Example:**
 
     cid = "javascript.0.showAlarmDialog"
 
-Skript setzt `showAlarmDialog = true` bei Alarm → Dialog öffnet sich
+Script sets `showAlarmDialog = true` on alarm → dialog opens
 
-## Dialog-Titel
+## Dialog Title
 
-### Mit dialogHeaderAsTitle
+### With dialogHeaderAsTitle
 
 *   `dialogHeaderAsTitle = true`
-*   Der Header des Widgets wird als Titel-Leiste des Dialogs verwendet
-*   Professionelle Darstellung mit dediziertem Titel-Bereich
+*   The widget's header is used as the dialog's title bar
+*   Professional display with dedicated title area
 
-### Ohne dialogHeaderAsTitle
+### Without dialogHeaderAsTitle
 
 *   `dialogHeaderAsTitle = false`
-*   Kein separater Titel, nur die View-Inhalte
-*   Maximale Flexibilität für eigene Titel innerhalb der View
+*   No separate title, only view content
+*   Maximum flexibility for custom titles within the view
 
-## Anwendungsbeispiele
+## Use Cases
 
-*   **Detailansichten**: Click auf Widget öffnet detaillierte View
-*   **Einstellungen**: Öffne Einstellungs-Dialog für komplexe Konfigurationen
-*   **Benachrichtigungen**: Automatisches Öffnen bei Alarmen (via OID)
-*   **Formulare**: Eingabe-Dialoge für Benutzereingaben
-*   **Mediaplayer**: Detaillierte Steuerung in separatem Dialog
+*   **Detail Views**: Click on widget opens detailed view
+*   **Settings**: Open settings dialog for complex configurations
+*   **Notifications**: Automatic opening on alarms (via OID)
+*   **Forms**: Input dialogs for user input
+*   **Media Player**: Detailed control in separate dialog

@@ -2,226 +2,226 @@
 
 ![Light Widget](img/collection-light.png)
 
-## Beschreibung
+## Description
 
-Das Light Widget ist eine umfassende Lichtsteuerung mit Farbauswahl, Helligkeitsregelung und Farbtemperatursteuerung. Es unterstützt RGB, HSV und CCT (Color Temperature) Lichter.
+The Light Widget is a comprehensive light control with color selection, brightness control, and color temperature control. It supports RGB, HSV, and CCT (Color Temperature) lights.
 
-## Einstellungshierarchie
+## Settings Hierarchy
 
-Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
+This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
 
-Die Widget-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
+The widget-specific settings override the more general settings.
 
-## Widget-spezifische Einstellungen
+## Widget-Specific Settings
 
-### Grundkonfiguration
+### Basic Configuration
 
-| Feldname              | Typ    | Standard | Beschreibung                           | Bedingung |
-| --------------------- | ------ | -------- | -------------------------------------- | --------- |
-| colorLightType        | select | 'rgb'    | Typ der Lichtsteuerung (rgb, cct, hsv) | -         |
-| colorLightUiComponent | select | 'wheel'  | UI-Komponente (wheel, box, slider)     | -         |
-| colorLightPadding     | number | 10       | Innenabstand                           | -         |
-| colorLightBorderColor | color  | -        | Rahmenfarbe                            | -         |
-| colorLightBorderWidth | number | -        | Rahmenbreite                           | -         |
+| Field Name            | Type   | Default | Description                           | Condition |
+| --------------------- | ------ | ------- | ------------------------------------- | --------- |
+| colorLightType        | select | 'rgb'   | Type of light control (rgb, cct, hsv) | -         |
+| colorLightUiComponent | select | 'wheel' | UI component (wheel, box, slider)     | -         |
+| colorLightPadding     | number | 10      | Inner padding                         | -         |
+| colorLightBorderColor | color  | -       | Border color                          | -         |
+| colorLightBorderWidth | number | -       | Border width                          | -         |
 
-### Schalter-OID
+### Switch OID
 
-| Feldname                 | Typ      | Standard | Beschreibung                       | Bedingung                     |
-| ------------------------ | -------- | -------- | ---------------------------------- | ----------------------------- |
-| colorLightSwitchOid      | text     | -        | OID für Ein/Aus-Schalter (boolean) | -                             |
-| colorLightButton         | checkbox | false    | Als Button verwenden (keine OID)   | -                             |
-| colorLightDelayLongPress | number   | 500      | Verzögerung für Long-Press (ms)    | Nur bei colorLightButton=true |
+| Field Name               | Type     | Default | Description                     | Condition                       |
+| ------------------------ | -------- | ------- | ------------------------------- | ------------------------------- |
+| colorLightSwitchOid      | text     | -       | OID for on/off switch (boolean) | -                               |
+| colorLightButton         | checkbox | false   | Use as button (no OID)          | -                               |
+| colorLightDelayLongPress | number   | 500     | Delay for long-press (ms)       | Only with colorLightButton=true |
 
-### RGB Einstellungen
+### RGB Settings
 
-| Feldname            | Typ  | Standard | Beschreibung                        | Bedingung |
-| ------------------- | ---- | -------- | ----------------------------------- | --------- |
-| colorLightRgbHexOid | text | -        | OID für RGB Hex-Wert (z.B. #FF0000) | -         |
-| colorLightRedOid    | text | -        | OID für Rot-Kanal (0-255)           | -         |
-| colorLightGreenOid  | text | -        | OID für Grün-Kanal (0-255)          | -         |
-| colorLightBlueOid   | text | -        | OID für Blau-Kanal (0-255)          | -         |
+| Field Name          | Type | Default | Description                           | Condition |
+| ------------------- | ---- | ------- | ------------------------------------- | --------- |
+| colorLightRgbHexOid | text | -       | OID for RGB hex value (e.g., #FF0000) | -         |
+| colorLightRedOid    | text | -       | OID for red channel (0-255)           | -         |
+| colorLightGreenOid  | text | -       | OID for green channel (0-255)         | -         |
+| colorLightBlueOid   | text | -       | OID for blue channel (0-255)          | -         |
 
-### Helligkeit
+### Brightness
 
-| Feldname                | Typ  | Standard | Beschreibung               | Bedingung |
-| ----------------------- | ---- | -------- | -------------------------- | --------- |
-| colorLightBrightnessOid | text | -        | OID für Helligkeit (0-100) | -         |
+| Field Name              | Type | Default | Description                | Condition |
+| ----------------------- | ---- | ------- | -------------------------- | --------- |
+| colorLightBrightnessOid | text | -       | OID for brightness (0-100) | -         |
 
-### HSV Einstellungen
+### HSV Settings
 
-| Feldname                | Typ  | Standard | Beschreibung                  | Bedingung                    |
-| ----------------------- | ---- | -------- | ----------------------------- | ---------------------------- |
-| colorLightHueOid        | text | -        | OID für Farbton/Hue (0-360)   | Nur bei colorLightType='hsv' |
-| colorLightSaturationOid | text | -        | OID für Sättigung (0-100)     | Nur bei colorLightType='hsv' |
-| colorLightHsvOid        | text | -        | OID für kombinierter HSV-Wert | Nur bei colorLightType='hsv' |
+| Field Name              | Type | Default | Description                | Condition                      |
+| ----------------------- | ---- | ------- | -------------------------- | ------------------------------ |
+| colorLightHueOid        | text | -       | OID for hue (0-360)        | Only with colorLightType='hsv' |
+| colorLightSaturationOid | text | -       | OID for saturation (0-100) | Only with colorLightType='hsv' |
+| colorLightHsvOid        | text | -       | OID for combined HSV value | Only with colorLightType='hsv' |
 
-### Farbtemperatur (CCT)
+### Color Temperature (CCT)
 
-| Feldname                 | Typ    | Standard | Beschreibung                    | Bedingung                    |
-| ------------------------ | ------ | -------- | ------------------------------- | ---------------------------- |
-| colorLightTemperatureOid | text   | -        | OID für Farbtemperatur (Kelvin) | Nur bei colorLightType='cct' |
-| colorLightCtMin          | number | 2700     | Minimale Farbtemperatur (warm)  | Nur bei colorLightType='cct' |
-| colorLightCtMax          | number | 6500     | Maximale Farbtemperatur (kalt)  | Nur bei colorLightType='cct' |
+| Field Name               | Type   | Default | Description                        | Condition                      |
+| ------------------------ | ------ | ------- | ---------------------------------- | ------------------------------ |
+| colorLightTemperatureOid | text   | -       | OID for color temperature (Kelvin) | Only with colorLightType='cct' |
+| colorLightCtMin          | number | 2700    | Minimum color temperature (warm)   | Only with colorLightType='cct' |
+| colorLightCtMax          | number | 6500    | Maximum color temperature (cold)   | Only with colorLightType='cct' |
 
-### UI-Größen
+### UI Sizes
 
-| Feldname              | Typ    | Standard | Beschreibung                   | Bedingung |
-| --------------------- | ------ | -------- | ------------------------------ | --------- |
-| colorLightSliderWidth | number | -        | Breite des Helligkeits-Sliders | -         |
-| colorLightModalWidth  | number | -        | Breite des Farb-Modals         | -         |
-| colorLightModalHeight | number | -        | Höhe des Farb-Modals           | -         |
+| Field Name            | Type   | Default | Description                | Condition |
+| --------------------- | ------ | ------- | -------------------------- | --------- |
+| colorLightSliderWidth | number | -       | Width of brightness slider | -         |
+| colorLightModalWidth  | number | -       | Width of color modal       | -         |
+| colorLightModalHeight | number | -       | Height of color modal      | -         |
 
-### Erweiterte Einstellungen
+### Advanced Settings
 
-| Feldname            | Typ      | Standard | Beschreibung                             | Bedingung                             |
-| ------------------- | -------- | -------- | ---------------------------------------- | ------------------------------------- |
-| colorWheelLightness | checkbox | false    | Helligkeit im Farbrad anzeigen           | Nur bei colorLightUiComponent='wheel' |
-| colorLightGamut     | select   | -        | Farbraum (sRGB, DCI-P3, Adobe RGB, etc.) | -                                     |
+| Field Name          | Type     | Default | Description                                 | Condition                               |
+| ------------------- | -------- | ------- | ------------------------------------------- | --------------------------------------- |
+| colorWheelLightness | checkbox | false   | Show lightness in color wheel               | Only with colorLightUiComponent='wheel' |
+| colorLightGamut     | select   | -       | Color space (sRGB, DCI-P3, Adobe RGB, etc.) | -                                       |
 
-## Lichttypen
+## Light Types
 
 ### RGB
 
-*   **RGB Hex**: Kompletter Farbwert als Hex-String (z.B. #FF0000 für Rot)
-*   **Separate Kanäle**: Rot, Grün, Blau jeweils 0-255
-*   **Verwendung**: Standard für die meisten RGB-Lichter
-*   **Vorteil**: Direkte Steuerung aller Farben
+*   **RGB Hex**: Complete color value as hex string (e.g., #FF0000 for red)
+*   **Separate Channels**: Red, green, blue each 0-255
+*   **Usage**: Standard for most RGB lights
+*   **Advantage**: Direct control of all colors
 
 ### CCT (Color Temperature)
 
-*   **Farbtemperatur**: Warmweiß (2700K) bis Kaltweiß (6500K)
-*   **Nur Weißtöne**: Keine Farbsteuerung
-*   **Verwendung**: Weiße LED-Strips, Deckenleuchten
-*   **Vorteil**: Natürliche Weißtöne für Arbeits-/Wohnräume
+*   **Color Temperature**: Warm white (2700K) to cool white (6500K)
+*   **White Tones Only**: No color control
+*   **Usage**: White LED strips, ceiling lights
+*   **Advantage**: Natural white tones for work/living spaces
 
 ### HSV (Hue, Saturation, Value)
 
-*   **Hue (Farbton)**: 0-360° (Farbkreis)
-*   **Saturation (Sättigung)**: 0-100% (Grau bis volle Farbe)
-*   **Value (Helligkeit)**: 0-100%
-*   **Verwendung**: Philips Hue, einige Smart-Lichter
-*   **Vorteil**: Intuitive Farbwahl über Farbrad
+*   **Hue**: 0-360° (color wheel)
+*   **Saturation**: 0-100% (gray to full color)
+*   **Value (Brightness)**: 0-100%
+*   **Usage**: Philips Hue, some smart lights
+*   **Advantage**: Intuitive color selection via color wheel
 
-## UI-Komponenten
+## UI Components
 
-### Wheel (Farbrad)
+### Wheel (Color Wheel)
 
-*   Kreisförmige Farbauswahl
-*   Intuitive Farbwahl durch Klick/Touch
-*   Optional mit Helligkeitsring (`colorWheelLightness`)
-*   Am besten für RGB/HSV
-*   Kompakte Darstellung
+*   Circular color selection
+*   Intuitive color choice by click/touch
+*   Optional with brightness ring (`colorWheelLightness`)
+*   Best for RGB/HSV
+*   Compact display
 
-### Box (Farbfeld)
+### Box (Color Field)
 
-*   Rechteckige Farbauswahl
-*   Helligkeit und Sättigung in einem Feld
-*   Farbton über Slider
-*   Präzise Farbwahl
-*   Größere Darstellung
+*   Rectangular color selection
+*   Brightness and saturation in one field
+*   Hue via slider
+*   Precise color selection
+*   Larger display
 
 ### Slider
 
-*   Separate Slider für jede Komponente
-*   RGB: 3 Slider (Rot, Grün, Blau)
-*   HSV: 3 Slider (Hue, Saturation, Value)
-*   CCT: 1 Slider (Temperatur)
-*   Präzise Steuerung
-*   Kompakt bei wenigen Werten
+*   Separate sliders for each component
+*   RGB: 3 sliders (red, green, blue)
+*   HSV: 3 sliders (hue, saturation, value)
+*   CCT: 1 slider (temperature)
+*   Precise control
+*   Compact with few values
 
-## OID-Erkennung
+## OID Detection
 
-Das Widget kann automatisch OIDs eines Lichts erkennen:
+The widget can automatically detect OIDs of a light:
 
-### Automatische Erkennung
+### Automatic Detection
 
-1.  Wähle eine Schalter-OID (`colorLightSwitchOid`)
-2.  Widget analysiert das Gerät
-3.  Findet automatisch RGB/HSV/CCT-OIDs
-4.  Konfiguriert Typ entsprechend
+1.  Select a switch OID (`colorLightSwitchOid`)
+2.  Widget analyzes the device
+3.  Automatically finds RGB/HSV/CCT OIDs
+4.  Configures type accordingly
 
-### Manuelle Konfiguration
+### Manual Configuration
 
-*   Alle OIDs können manuell gesetzt werden
-*   Nützlich bei ungewöhnlichen Geräten
-*   Ermöglicht individuelle Zuordnung
+*   All OIDs can be set manually
+*   Useful for unusual devices
+*   Allows individual assignment
 
-## Farbsteuerung
+## Color Control
 
-### RGB-Steuerung
+### RGB Control
 
 **Option 1: RGB Hex**
 
-*   Setze nur `colorLightRgbHexOid`
-*   Widget schreibt Hex-Wert (z.B. #FF0000)
-*   Einfachste Konfiguration
+*   Set only `colorLightRgbHexOid`
+*   Widget writes hex value (e.g., #FF0000)
+*   Simplest configuration
 
-**Option 2: Separate Kanäle**
+**Option 2: Separate Channels**
 
-*   Setze `colorLightRedOid`, `colorLightGreenOid`, `colorLightBlueOid`
-*   Widget schreibt separate Werte (0-255)
-*   Mehr Kontrolle, aber aufwändiger
+*   Set `colorLightRedOid`, `colorLightGreenOid`, `colorLightBlueOid`
+*   Widget writes separate values (0-255)
+*   More control, but more complex
 
-### HSV-Steuerung
+### HSV Control
 
-**Option 1: HSV kombiniert**
+**Option 1: HSV Combined**
 
-*   Setze `colorLightHsvOid`
-*   Widget schreibt kombinierten HSV-String
-*   Format abhängig vom Gerät
+*   Set `colorLightHsvOid`
+*   Widget writes combined HSV string
+*   Format depends on device
 
-**Option 2: Separate Werte**
+**Option 2: Separate Values**
 
-*   Setze `colorLightHueOid`, `colorLightSaturationOid`, `colorLightBrightnessOid`
-*   Widget schreibt separate Werte
-*   Flexibler, aber mehr OIDs
+*   Set `colorLightHueOid`, `colorLightSaturationOid`, `colorLightBrightnessOid`
+*   Widget writes separate values
+*   More flexible, but more OIDs
 
-### Farbtemperatur (CCT)
+### Color Temperature (CCT)
 
-*   Setze `colorLightTemperatureOid`
-*   Definiere Min/Max in Kelvin
-*   Slider zeigt Warmweiß → Kaltweiß
-*   Widget schreibt Kelvin-Wert
+*   Set `colorLightTemperatureOid`
+*   Define min/max in Kelvin
+*   Slider shows warm white → cool white
+*   Widget writes Kelvin value
 
-## Helligkeitsregelung
+## Brightness Control
 
 *   Separate OID: `colorLightBrightnessOid`
-*   Wert: 0-100%
-*   Slider im Widget
-*   Kann mit allen Lichttypen kombiniert werden
+*   Value: 0-100%
+*   Slider in widget
+*   Can be combined with all light types
 
-## Button-Modus
+## Button Mode
 
-Mit `colorLightButton = true`:
+With `colorLightButton = true`:
 
-*   Widget öffnet Modal bei Click
-*   Kein direktes Schreiben auf OID
-*   Long-Press-Verzögerung konfigurierbar
-*   Nützlich für komplexe Steuerungen ohne direkte OID
+*   Widget opens modal on click
+*   No direct writing to OID
+*   Long-press delay configurable
+*   Useful for complex controls without direct OID
 
-## Modal-Dialog
+## Modal Dialog
 
-Bei Click auf Widget (außer Button-Modus):
+On widget click (except button mode):
 
-*   Öffnet Farb-Auswahl-Dialog
-*   Größe über `colorLightModalWidth/Height` einstellbar
-*   Vollständige Farbsteuerung
-*   Schließt nach Auswahl oder Click außerhalb
+*   Opens color selection dialog
+*   Size adjustable via `colorLightModalWidth/Height`
+*   Complete color control
+*   Closes after selection or click outside
 
-## Farbraum (Gamut)
+## Color Space (Gamut)
 
-Optionaler Farbraum für präzise Farbwiedergabe:
+Optional color space for precise color reproduction:
 
-*   **sRGB**: Standard (Internet, Monitore)
-*   **DCI-P3**: Erweiterter Farbraum (Apple-Displays)
-*   **Adobe RGB**: Professionelle Fotografie
-*   **Rec. 2020**: HDR, Zukunftssicher
+*   **sRGB**: Standard (Internet, monitors)
+*   **DCI-P3**: Extended color space (Apple displays)
+*   **Adobe RGB**: Professional photography
+*   **Rec. 2020**: HDR, future-proof
 
-**Hinweis:** Nur setzen, wenn dein Licht einen spezifischen Farbraum unterstützt.
+**Note:** Only set if your light supports a specific color space.
 
-## Anwendungsbeispiele
+## Use Cases
 
-### RGB LED-Strip
+### RGB LED Strip
 
     colorLightType: rgb
     colorLightUiComponent: wheel
@@ -238,7 +238,7 @@ Optionaler Farbraum für präzise Farbwiedergabe:
     colorLightSaturationOid: hue.0.lamp.sat
     colorLightBrightnessOid: hue.0.lamp.bri
 
-### CCT Deckenleuchte
+### CCT Ceiling Light
 
     colorLightType: cct
     colorLightUiComponent: slider
@@ -248,10 +248,10 @@ Optionaler Farbraum für präzise Farbwiedergabe:
     colorLightCtMin: 2700
     colorLightCtMax: 6500
 
-### RGB Button (ohne OID)
+### RGB Button (without OID)
 
     colorLightButton: true
     colorLightDelayLongPress: 1000
     colorLightUiComponent: box
 
-Nutze JavaScript-Skript um auf Widget-Events zu reagieren.
+Use JavaScript script to react to widget events.
