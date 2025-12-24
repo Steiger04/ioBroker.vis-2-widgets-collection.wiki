@@ -2,62 +2,62 @@
 
 ![Switch Widget](img/collection-switch.png)
 
-## Description
+## Beschreibung
 
-The Switch Widget is a specialized switch for boolean values. It provides a modern Material-UI Switch representation with configurable colors and sizes.
+Das Switch Widget ist ein spezialisierter Schalter für boolesche Werte. Es bietet eine moderne Material-UI Switch-Darstellung mit konfigurierbaren Farben und Größen.
 
-## Settings Hierarchy
+## Einstellungshierarchie
 
-This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
+Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
 
-The widget-specific settings override the more general settings.
+Die Widget-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
 
-## Widget-Specific Settings
+## Widget-spezifische Einstellungen
 
-| Field Name      | Type           | Default | Description                                | Condition            |
-| --------------- | -------------- | ------- | ------------------------------------------ | -------------------- |
-| thumbSize       | slider (1-100) | -       | Size of the switch thumb in pixels         | -                    |
-| thumbColorTrue  | color          | -       | Color of the thumb in "true" state         | -                    |
-| thumbColorFalse | color          | -       | Color of the thumb in "false" state        | -                    |
-| trackSize       | slider (1-100) | -       | Size of the switch track in pixels         | -                    |
-| trackColor      | color          | -       | Color of the track                         | -                    |
-| onlyDisplay     | checkbox       | false   | Display only (no write permissions on OID) | Only when write=true |
+| Feldname        | Typ            | Standard | Beschreibung                                | Bedingung           |
+| --------------- | -------------- | -------- | ------------------------------------------- | ------------------- |
+| thumbSize       | slider (1-100) | -        | Größe des Schalter-Knopfs (Thumb) in Pixel  | -                   |
+| thumbColorTrue  | color          | -        | Farbe des Knopfs im Zustand "true"          | -                   |
+| thumbColorFalse | color          | -        | Farbe des Knopfs im Zustand "false"         | -                   |
+| trackSize       | slider (1-100) | -        | Größe der Schalter-Schiene (Track) in Pixel | -                   |
+| trackColor      | color          | -        | Farbe der Schiene                           | -                   |
+| onlyDisplay     | checkbox       | false    | Nur Anzeige (keine Schreibrechte auf OID)   | Nur wenn write=true |
 
-## Boolean Options
+## Boolean-Optionen
 
-The Switch Widget works with two boolean values:
+Das Switch Widget arbeitet mit zwei Boolean-Werten:
 
-### True State
+### True-Zustand
 
-*   Switch is "on"
-*   Thumb is displayed in `thumbColorTrue` color
-*   Typically positioned on the right
+*   Schalter ist "eingeschaltet"
+*   Knopf wird in der Farbe `thumbColorTrue` angezeigt
+*   Typischerweise rechts positioniert
 
-### False State
+### False-Zustand
 
-*   Switch is "off"
-*   Thumb is displayed in `thumbColorFalse` color
-*   Typically positioned on the left
+*   Schalter ist "ausgeschaltet"
+*   Knopf wird in der Farbe `thumbColorFalse` angezeigt
+*   Typischerweise links positioniert
 
-## Visual Representation
+## Visuelle Darstellung
 
-The widget consists of two main components:
+Das Widget besteht aus zwei Hauptkomponenten:
 
-### Thumb
+### Thumb (Knopf)
 
-*   Movable part of the switch
-*   Size adjustable via `thumbSize`
-*   Color depends on state (thumbColorTrue/thumbColorFalse)
+*   Beweglicher Teil des Schalters
+*   Größe einstellbar über `thumbSize`
+*   Farbe abhängig vom Zustand (thumbColorTrue/thumbColorFalse)
 
-### Track
+### Track (Schiene)
 
-*   Background rail on which the thumb moves
-*   Size adjustable via `trackSize`
-*   Color adjustable via `trackColor`
+*   Hintergrund-Schiene, auf der sich der Knopf bewegt
+*   Größe einstellbar über `trackSize`
+*   Farbe einstellbar über `trackColor`
 
-## Use Cases
+## Anwendungsbeispiele
 
-*   **Light Control**: On/Off switch for lamps
-*   **Device Control**: Enable/Disable devices
-*   **Mode Switching**: Automatic/Manual, Day/Night, etc.
-*   **Notifications**: Enable/Disable toggle
+*   **Lichtsteuerung**: Ein/Aus-Schalter für Lampen
+*   **Gerätesteuerung**: Aktivieren/Deaktivieren von Geräten
+*   **Modus-Umschaltung**: Automatik/Manuell, Tag/Nacht, etc.
+*   **Benachrichtigungen**: Enable/Disable-Schalter

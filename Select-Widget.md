@@ -2,87 +2,87 @@
 
 ![Select Widget](img/collection-select.png)
 
-## Description
+## Beschreibung
 
-The Select Widget provides a dropdown selection for various data types. It is space-saving and clear, especially with many options.
+Das Select Widget bietet eine Dropdown-Auswahl für verschiedene Datentypen. Es ist platzsparend und übersichtlich, besonders bei vielen Optionen.
 
-## Settings Hierarchy
+## Einstellungshierarchie
 
-This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
+Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
 
-The widget-specific settings override the more general settings.
+Die Widget-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
 
-## Widget-Specific Settings
+## Widget-spezifische Einstellungen
 
-| Field Name  | Type     | Default | Description                                | Condition            |
-| ----------- | -------- | ------- | ------------------------------------------ | -------------------- |
-| arrowColor  | color    | -       | Color of the dropdown arrow                | -                    |
-| onlyDisplay | checkbox | false   | Display only (no write permissions on OID) | Only when write=true |
+| Feldname    | Typ      | Standard | Beschreibung                              | Bedingung           |
+| ----------- | -------- | -------- | ----------------------------------------- | ------------------- |
+| arrowColor  | color    | -        | Farbe des Dropdown-Pfeils                 | -                   |
+| onlyDisplay | checkbox | false    | Nur Anzeige (keine Schreibrechte auf OID) | Nur wenn write=true |
 
-## Data Types
+## Datentypen
 
-The Select Widget supports various data types:
+Das Select Widget unterstützt verschiedene Datentypen:
 
 ### Boolean
 
-*   Dropdown with two options: true and false
-*   Compact alternative to Switch or Checkbox
-*   Typical application: On/Off selection in lists
+*   Dropdown mit zwei Optionen: true und false
+*   Kompakte Alternative zu Switch oder Checkbox
+*   Typische Anwendung: Ein/Aus-Auswahl in Listen
 
 ### Number
 
-*   Dropdown with numeric values
-*   Example: Temperature levels (18, 20, 22, 24°C)
-*   Good for discrete values with clear meaning
+*   Dropdown mit numerischen Werten
+*   Beispiel: Temperaturstufen (18, 20, 22, 24°C)
+*   Gut für diskrete Werte mit klarer Bedeutung
 
 ### String
 
-*   Dropdown with text values
-*   Example: Operating modes (Auto, Manual, Eco, Comfort, Sport)
-*   Standard use case for selection menus
+*   Dropdown mit Textwerten
+*   Beispiel: Betriebsmodi (Auto, Manuell, Eco, Comfort, Sport)
+*   Standard-Anwendungsfall für Auswahlmenüs
 
 ### Mixed
 
-*   Dropdown with any values
-*   Flexible application for different data types
-*   Example: Mixed lists with numbers and texts
+*   Dropdown mit beliebigen Werten
+*   Flexible Anwendung für verschiedene Datentypen
+*   Beispiel: Gemischte Listen mit Zahlen und Texten
 
-## Functionality
+## Funktionsweise
 
-### Closed State
+### Geschlossener Zustand
 
-*   Shows the currently selected value
-*   Dropdown arrow in the configured color (`arrowColor`)
-*   Compact display
+*   Zeigt den aktuell ausgewählten Wert an
+*   Dropdown-Pfeil in der konfigurierten Farbe (`arrowColor`)
+*   Kompakte Darstellung
 
-### Open State
+### Geöffneter Zustand
 
-*   List of all available options
-*   Current value is highlighted
-*   Click outside closes the dropdown
+*   Liste aller verfügbaren Optionen
+*   Aktueller Wert ist hervorgehoben
+*   Click außerhalb schließt das Dropdown
 
-## Value-Specific Settings
+## Value-spezifische Einstellungen
 
-Individual settings can be made for each option in the dropdown:
+Für jede Option im Dropdown können individuelle Einstellungen vorgenommen werden:
 
-*   Icon (large and small)
-*   Text (header, footer)
-*   Colors (icon, text, background)
-*   All Common fields with suffix (e.g., icon1, header2, ...)
+*   Icon (groß und klein)
+*   Text (Header, Footer)
+*   Farben (Icon, Text, Hintergrund)
+*   Alle Common-Felder mit Suffix (z.B. icon1, header2, ...)
 
-**Note:** Icons and additional texts are displayed in the dropdown list, not in the closed state.
+**Hinweis:** Icons und zusätzliche Texte werden in der Dropdown-Liste angezeigt, nicht im geschlossenen Zustand.
 
-## Use Cases
+## Anwendungsbeispiele
 
-*   **Thermostat Modes**: Auto, Heat, Cool, Eco, Comfort
-*   **Fan Speeds**: Off, 1, 2, 3, Auto
-*   **Light Scenes**: Off, Reading, Movie, Party, Relaxation
-*   **Alarm Mode**: Armed, Partially Armed, Disarmed, Vacation
-*   **Playlist Selection**: List of all available playlists
+*   **Thermostat-Modi**: Auto, Heizen, Kühlen, Eco, Comfort
+*   **Lüfterstufen**: Aus, 1, 2, 3, Auto
+*   **Lichtszenen**: Aus, Lesen, Film, Party, Entspannung
+*   **Alarmmodus**: Scharf, Teilscharf, Unscharf, Urlaub
+*   **Playlist-Auswahl**: Liste aller verfügbaren Playlists
 
-## Advantages
+## Vorteile
 
-*   **Space-saving**: Only one line in closed state
-*   **Clear**: All options in sorted list
-*   **Scalable**: Suitable for many options (>5)
-*   **Standard UI**: Familiar control element
+*   **Platzsparend**: Nur eine Zeile im geschlossenen Zustand
+*   **Übersichtlich**: Alle Optionen in sortierter Liste
+*   **Skalierbar**: Geeignet für viele Optionen (>5)
+*   **Standard-UI**: Vertrautes Bedienelement

@@ -2,59 +2,59 @@
 
 ![Checkbox Widget](img/collection-checkbox.png)
 
-## Description
+## Beschreibung
 
-The Checkbox Widget provides a checkbox representation for boolean values with configurable label placement.
+Das Checkbox Widget bietet eine Checkbox-Darstellung für boolesche Werte mit konfigurierbarer Label-Platzierung.
 
-## Settings Hierarchy
+## Einstellungshierarchie
 
-This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
+Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
 
-The widget-specific settings override the more general settings.
+Die Widget-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
 
-## Widget-Specific Settings
+## Widget-spezifische Einstellungen
 
-| Field Name             | Type     | Default | Description                                    | Condition            |
-| ---------------------- | -------- | ------- | ---------------------------------------------- | -------------------- |
-| checkboxLabelPlacement | select   | 'end'   | Position of the label relative to the checkbox | -                    |
-| withoutLabel           | checkbox | false   | Show checkbox without label                    | -                    |
-| onlyDisplay            | checkbox | false   | Display only (no write permissions on OID)     | Only when write=true |
+| Feldname               | Typ      | Standard | Beschreibung                              | Bedingung           |
+| ---------------------- | -------- | -------- | ----------------------------------------- | ------------------- |
+| checkboxLabelPlacement | select   | 'end'    | Position des Labels relativ zur Checkbox  | -                   |
+| withoutLabel           | checkbox | false    | Checkbox ohne Label anzeigen              | -                   |
+| onlyDisplay            | checkbox | false    | Nur Anzeige (keine Schreibrechte auf OID) | Nur wenn write=true |
 
-## Label Placement
+## Label-Platzierung
 
-The position of the label can be controlled via `checkboxLabelPlacement`:
+Die Position des Labels kann über `checkboxLabelPlacement` gesteuert werden:
 
 ### Top
 
-*   Label is displayed above the checkbox
-*   Vertical arrangement
+*   Label wird oberhalb der Checkbox angezeigt
+*   Vertikale Anordnung
 
 ### Bottom
 
-*   Label is displayed below the checkbox
-*   Vertical arrangement
+*   Label wird unterhalb der Checkbox angezeigt
+*   Vertikale Anordnung
 
 ### Start
 
-*   Label is displayed to the left of the checkbox (in LTR layout)
-*   Horizontal arrangement
-*   Default left-aligned
+*   Label wird links von der Checkbox angezeigt (bei LTR-Layout)
+*   Horizontale Anordnung
+*   Standardmäßig linksbündig
 
-### End (Default)
+### End (Standard)
 
-*   Label is displayed to the right of the checkbox (in LTR layout)
-*   Horizontal arrangement
-*   Default right-aligned
+*   Label wird rechts von der Checkbox angezeigt (bei LTR-Layout)
+*   Horizontale Anordnung
+*   Standardmäßig rechtsbündig
 
-### Without Label
+### Ohne Label
 
-*   Enable `withoutLabel` to show only the checkbox without text
-*   Useful for compact displays or when the label is replaced by other elements (header/footer)
+*   Aktiviere `withoutLabel` um nur die Checkbox ohne Beschriftung anzuzeigen
+*   Nützlich für kompakte Darstellungen oder wenn das Label durch andere Elemente (Header/Footer) ersetzt wird
 
-## Use Cases
+## Anwendungsbeispiele
 
-*   **Settings**: Enable/Disable options
-*   **Checklists**: Check off tasks
-*   **Filters**: Selection of filter criteria
-*   **Consents**: Confirmations/agreements
-*   **Notifications**: Enable/Disable toggle with label
+*   **Einstellungen**: Aktivieren/Deaktivieren von Optionen
+*   **Checklisten**: Aufgaben abhaken
+*   **Filter**: Auswahl von Filterkriterien
+*   **Zustimmungen**: Bestätigungen/Einverständniserklärungen
+*   **Benachrichtigungen**: Enable/Disable-Schalter mit Beschriftung

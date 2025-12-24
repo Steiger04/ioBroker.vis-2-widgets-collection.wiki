@@ -2,117 +2,117 @@
 
 ![Slider Widget](img/collection-slider.png)
 
-## Description
+## Beschreibung
 
-The Slider Widget is a slider for numeric values with extensive configuration options for orientation, marks, and icons.
+Das Slider Widget ist ein Schieberegler für numerische Werte mit umfangreichen Konfigurationsmöglichkeiten für Orientierung, Markierungen und Icons.
 
-## Settings Hierarchy
+## Einstellungshierarchie
 
-This widget uses all **vis-2 Settings** and **Common Settings**. See [Home](Home) for details.
+Dieses Widget nutzt alle **vis-2 Einstellungen** und **Common Einstellungen**. Siehe [Home](Home) für Details.
 
-The widget-specific settings override the more general settings.
+Die Widget-spezifischen Einstellungen überschreiben die allgemeineren Einstellungen.
 
-## Widget-Specific Settings
+## Widget-spezifische Einstellungen
 
-### Basic Settings
+### Grundeinstellungen
 
-| Field Name        | Type   | Default      | Description                            | Condition |
-| ----------------- | ------ | ------------ | -------------------------------------- | --------- |
-| sliderSize        | slider | -            | Thickness of the slider in pixels      | -         |
-| sliderOrientation | select | 'horizontal' | Orientation of the slider              | -         |
-| valueLabelDisplay | select | 'auto'       | Display of value label (auto, on, off) | -         |
-| labelPosition     | select | 'top'        | Position of the label                  | -         |
-| sliderColor       | color  | -            | Color of the slider                    | -         |
+| Feldname          | Typ    | Standard     | Beschreibung                            | Bedingung |
+| ----------------- | ------ | ------------ | --------------------------------------- | --------- |
+| sliderSize        | slider | -            | Dicke des Schiebereglers in Pixel       | -         |
+| sliderOrientation | select | 'horizontal' | Ausrichtung des Schiebereglers          | -         |
+| valueLabelDisplay | select | 'auto'       | Anzeige des Wert-Labels (auto, on, off) | -         |
+| labelPosition     | select | 'top'        | Position des Labels                     | -         |
+| sliderColor       | color  | -            | Farbe des Schiebereglers                | -         |
 
-### Value Range
+### Wertebereich
 
-| Field Name | Type   | Default | Description   | Condition |
-| ---------- | ------ | ------- | ------------- | --------- |
-| minValue   | number | 0       | Minimum value | -         |
-| maxValue   | number | 100     | Maximum value | -         |
-| step       | number | 1       | Step size     | -         |
+| Feldname | Typ    | Standard | Beschreibung   | Bedingung |
+| -------- | ------ | -------- | -------------- | --------- |
+| minValue | number | 0        | Minimaler Wert | -         |
+| maxValue | number | 100      | Maximaler Wert | -         |
+| step     | number | 1        | Schrittweite   | -         |
 
-### Marks
+### Markierungen
 
-| Field Name      | Type     | Default  | Description                           | Condition            |
-| --------------- | -------- | -------- | ------------------------------------- | -------------------- |
-| marks           | checkbox | false    | Show marks                            | -                    |
-| markPosition    | select   | 'bottom' | Position of marks (top, bottom, both) | Only when marks=true |
-| markStep        | number   | -        | Step size of marks                    | Only when marks=true |
-| markerTextColor | color    | -        | Text color of marks                   | Only when marks=true |
-| markerTextSize  | slider   | -        | Text size of marks                    | Only when marks=true |
-| markerIconColor | color    | -        | Icon color of marks                   | Only when marks=true |
-| markerIconSize  | slider   | -        | Icon size of marks                    | Only when marks=true |
+| Feldname        | Typ      | Standard | Beschreibung                                  | Bedingung           |
+| --------------- | -------- | -------- | --------------------------------------------- | ------------------- |
+| marks           | checkbox | false    | Markierungen anzeigen                         | -                   |
+| markPosition    | select   | 'bottom' | Position der Markierungen (top, bottom, both) | Nur wenn marks=true |
+| markStep        | number   | -        | Schrittweite der Markierungen                 | Nur wenn marks=true |
+| markerTextColor | color    | -        | Textfarbe der Markierungen                    | Nur wenn marks=true |
+| markerTextSize  | slider   | -        | Textgröße der Markierungen                    | Nur wenn marks=true |
+| markerIconColor | color    | -        | Icon-Farbe der Markierungen                   | Nur wenn marks=true |
+| markerIconSize  | slider   | -        | Icon-Größe der Markierungen                   | Nur wenn marks=true |
 
-### Start Icon (Min)
+### Start-Icon (Min)
 
-| Field Name     | Type   | Default | Description                 | Condition |
-| -------------- | ------ | ------- | --------------------------- | --------- |
-| iconSmallMin   | icon64 | -       | Small icon (SVG) at start   | -         |
-| iconMin        | image  | -       | Large icon (image) at start | -         |
-| iconSizeStart  | slider | -       | Size of start icon          | -         |
-| startIconColor | color  | -       | Color of start icon         | -         |
+| Feldname       | Typ    | Standard | Beschreibung                 | Bedingung |
+| -------------- | ------ | -------- | ---------------------------- | --------- |
+| iconSmallMin   | icon64 | -        | Kleines Icon (SVG) am Anfang | -         |
+| iconMin        | image  | -        | Großes Icon (Bild) am Anfang | -         |
+| iconSizeStart  | slider | -        | Größe des Start-Icons        | -         |
+| startIconColor | color  | -        | Farbe des Start-Icons        | -         |
 
-### End Icon (Max)
+### End-Icon (Max)
 
-| Field Name   | Type   | Default | Description               | Condition |
-| ------------ | ------ | ------- | ------------------------- | --------- |
-| iconSmallMax | icon64 | -       | Small icon (SVG) at end   | -         |
-| iconMax      | image  | -       | Large icon (image) at end | -         |
-| iconSizeEnd  | slider | -       | Size of end icon          | -         |
-| endIconColor | color  | -       | Color of end icon         | -         |
+| Feldname     | Typ    | Standard | Beschreibung               | Bedingung |
+| ------------ | ------ | -------- | -------------------------- | --------- |
+| iconSmallMax | icon64 | -        | Kleines Icon (SVG) am Ende | -         |
+| iconMax      | image  | -        | Großes Icon (Bild) am Ende | -         |
+| iconSizeEnd  | slider | -        | Größe des End-Icons        | -         |
+| endIconColor | color  | -        | Farbe des End-Icons        | -         |
 
-## Orientation
+## Orientierung
 
 ### Horizontal
 
-*   Slider from left to right
-*   Default orientation
-*   Value increases to the right
+*   Schieberegler von links nach rechts
+*   Standard-Ausrichtung
+*   Wert steigt nach rechts
 
-### Vertical
+### Vertikal
 
-*   Slider from bottom to top
-*   Space-saving for narrow layouts
-*   Value increases upward
+*   Schieberegler von unten nach oben
+*   Platzsparend für schmale Layouts
+*   Wert steigt nach oben
 
-## Marks
+## Markierungen
 
-Marks help with orientation on the slider:
+Markierungen helfen bei der Orientierung auf dem Schieberegler:
 
-### Step Size
+### Schrittweite
 
-*   `markStep` defines the distance between marks
-*   Example: With minValue=0, maxValue=100, markStep=10, marks are displayed at 0, 10, 20, ... 100
+*   `markStep` definiert den Abstand zwischen Markierungen
+*   Beispiel: Bei minValue=0, maxValue=100, markStep=10 werden Markierungen bei 0, 10, 20, ... 100 angezeigt
 
 ### Position
 
-*   **Top**: Marks above the slider
-*   **Bottom**: Marks below the slider
-*   **Both**: Marks on both sides
+*   **Top**: Markierungen oberhalb des Sliders
+*   **Bottom**: Markierungen unterhalb des Sliders
+*   **Both**: Markierungen auf beiden Seiten
 
 ### Styling
 
-*   Text and icons at marks can be styled separately
-*   Color and size independently adjustable
+*   Text und Icons an Markierungen können separat gestylt werden
+*   Farbe und Größe unabhängig einstellbar
 
 ## Min/Max Icons
 
-Icons at the ends of the slider visualize the value range:
+Icons an den Enden des Schiebereglers visualisieren den Wertebereich:
 
-### Start Icon (Minimum)
+### Start-Icon (Minimum)
 
-*   Displayed at the start of the slider (left for horizontal, bottom for vertical)
-*   Example: Speaker icon for volume minimum
+*   Wird am Anfang des Schiebereglers angezeigt (links bei horizontal, unten bei vertikal)
+*   Beispiel: Lautsprecher-Symbol für Lautstärke-Minimum
 
-### End Icon (Maximum)
+### End-Icon (Maximum)
 
-*   Displayed at the end of the slider (right for horizontal, top for vertical)
-*   Example: Speaker icon with sound waves for volume maximum
+*   Wird am Ende des Schiebereglers angezeigt (rechts bei horizontal, oben bei vertikal)
+*   Beispiel: Lautsprecher-Symbol mit Schallwellen für Lautstärke-Maximum
 
-## Use Cases
+## Anwendungsbeispiele
 
-*   **Volume Control**: Min-Icon = quiet speaker, Max-Icon = loud speaker
-*   **Brightness Control**: Min-Icon = moon, Max-Icon = sun
-*   **Temperature**: Min-Icon = snowflake, Max-Icon = flame
-*   **Blinds**: Vertical, Min = closed, Max = open
+*   **Lautstärkeregler**: Min-Icon = leiser Lautsprecher, Max-Icon = lauter Lautsprecher
+*   **Helligkeitsregler**: Min-Icon = Mond, Max-Icon = Sonne
+*   **Temperatur**: Min-Icon = Schneeflocke, Max-Icon = Flamme
+*   **Jalousie**: Vertikal, Min = geschlossen, Max = offen
