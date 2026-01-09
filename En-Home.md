@@ -102,6 +102,50 @@ These settings are available for all widgets in the collection.
 | iconXOffset | text           | 0px     | Horizontal offset   |
 | iconYOffset | text           | 0px     | Vertical offset     |
 
+#### Icon Coloring
+
+Icon coloring works **automatically** for:
+
+*   **Base64 icons** (SVG, PNG, GIF): Always colorable
+*   **PNG/GIF URLs** (e.g., `../vis-icontwo/...`): Only if **monochrome with transparent background**
+
+**Behavior:**
+
+*   ✅ **Colorable**: Icon is colored in `iconColor`
+*   ❌ **Not colorable**: `iconColor` is ignored, icon remains original (e.g., colorful photos, JPG)
+
+#### Supported Icon Formats
+
+| Format | Base64 | URL | Condition |
+|--------|--------|-----|-----------||
+| **SVG** | ✅ | ✅ | None |
+| **PNG** | ✅ | ✅ | Monochrome + Transparency |
+| **GIF** | ✅ | ✅ | Monochrome + Transparency |
+| **JPG** | ⚠️ | ❌ | No transparency |
+
+#### Examples
+
+**Monochrome PNG (colorable):**
+
+    Icon: ../vis-icontwo/Doors_Windows/Shutter/blinds2_20.png
+    Icon Color: #ff0000
+    → Result: Red icon
+
+**Colorful photo (not colorable):**
+
+    Icon: https://example.com/photo.jpg
+    Icon Color: #00ff00
+    → Result: Original photo (color ignored)
+
+#### Common Issues
+
+| Problem | Solution |
+|---------|----------|
+| Icon not colored (URL) | Use monochrome PNG with transparency or Base64 |
+| Icon not colored (Base64) | Select a color in the `iconColor` field |
+| Icon is blurry | Use PNG or SVG instead of JPG |
+| CORS error with external URLs | Use Base64 or local icons (`../vis-icontwo/...`) |
+
 ### Header
 
 | Field Name   | Type     | Default | Description               |

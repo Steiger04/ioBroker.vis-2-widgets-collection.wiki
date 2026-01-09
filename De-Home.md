@@ -102,6 +102,50 @@ Diese Einstellungen sind für alle Widgets der Collection verfügbar.
 | iconXOffset | text           | 0px      | Horizontaler Versatz |
 | iconYOffset | text           | 0px      | Vertikaler Versatz   |
 
+#### Icon-Färbung
+
+Die Icon-Färbung funktioniert **automatisch** für:
+
+*   **Base64-Icons** (SVG, PNG, GIF): Immer färbbar
+*   **PNG/GIF-URLs** (z.B. `../vis-icontwo/...`): Nur wenn **einfarbig mit transparentem Hintergrund**
+
+**Verhalten:**
+
+*   ✅ **Färbbar**: Icon wird in `iconColor` eingefärbt
+*   ❌ **Nicht färbbar**: `iconColor` wird ignoriert, Icon bleibt original (z.B. farbige Fotos, JPG)
+
+#### Unterstützte Icon-Formate
+
+| Format | Base64 | URL | Bedingung |
+|--------|--------|-----|-----------||
+| **SVG** | ✅ | ✅ | Keine |
+| **PNG** | ✅ | ✅ | Einfarbig + Transparenz |
+| **GIF** | ✅ | ✅ | Einfarbig + Transparenz |
+| **JPG** | ⚠️ | ❌ | Keine Transparenz |
+
+#### Beispiele
+
+**Einfarbiges PNG (färbbar):**
+
+    Icon: ../vis-icontwo/Doors_Windows/Shutter/blinds2_20.png
+    Icon-Farbe: #ff0000
+    → Ergebnis: Rotes Icon
+
+**Farbiges Foto (nicht färbbar):**
+
+    Icon: https://example.com/photo.jpg
+    Icon-Farbe: #00ff00
+    → Ergebnis: Original-Foto (Farbe ignoriert)
+
+#### Häufige Probleme
+
+| Problem | Lösung |
+|---------|--------|
+| Icon wird nicht gefärbt (URL) | Verwende einfarbiges PNG mit Transparenz oder Base64 |
+| Icon wird nicht gefärbt (Base64) | Wähle eine Farbe im `iconColor`-Feld |
+| Icon ist verschwommen | Verwende PNG oder SVG statt JPG |
+| CORS-Fehler bei externen URLs | Verwende Base64 oder lokale Icons (`../vis-icontwo/...`) |
+
 ### Header
 
 | Feldname     | Typ      | Standard | Beschreibung         |
