@@ -14,3 +14,4 @@
 *   [Dialog Widget](En-Dialog-Widget)
 *   [Gauge Widget](En-Gauge-Widget)
 *   [Light Widget](En-Light-Widget)
+*   [JSON Table Widget](En-JsonTable-Widget)
