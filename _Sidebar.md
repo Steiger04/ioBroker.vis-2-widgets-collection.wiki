@@ -11,12 +11,14 @@
 *   [Switch Widget](De-Switch-Widget)
 *   [Checkbox Widget](De-Checkbox-Widget)
 *   [Slider Widget](De-Slider-Widget)
+*   [Input Widget](De-Input-Widget)
 *   [ButtonGroup Widget](De-ButtonGroup-Widget)
 *   [Select Widget](De-Select-Widget)
 *   [RadioGroup Widget](De-RadioGroup-Widget)
 *   [Dialog Widget](De-Dialog-Widget)
 *   [Gauge Widget](De-Gauge-Widget)
 *   [Light Widget](De-Light-Widget)
+*   [JSON Table Widget](De-JsonTable-Widget)
 
 ***
 
@@ -26,9 +28,11 @@
 *   [Switch Widget](En-Switch-Widget)
 *   [Checkbox Widget](En-Checkbox-Widget)
 *   [Slider Widget](En-Slider-Widget)
+*   [Input Widget](En-Input-Widget)
 *   [ButtonGroup Widget](En-ButtonGroup-Widget)
 *   [Select Widget](En-Select-Widget)
 *   [RadioGroup Widget](En-RadioGroup-Widget)
 *   [Dialog Widget](En-Dialog-Widget)
 *   [Gauge Widget](En-Gauge-Widget)
 *   [Light Widget](En-Light-Widget)
+*   [JSON Table Widget](En-JsonTable-Widget)
