@@ -19,6 +19,9 @@
 *   [Gauge Widget](De-Gauge-Widget)
 *   [Light Widget](De-Light-Widget)
 *   [JSON Table Widget](De-JsonTable-Widget)
+*   [ECharts Widget](De-Echarts-Widget)
+*   [ECharts JSON-Formate](De-Echarts-JSON-Formate)
+*   [Theme-Studio](De-Theme-Studio)
 
 ***
 
@@ -36,3 +39,6 @@
 *   [Gauge Widget](En-Gauge-Widget)
 *   [Light Widget](En-Light-Widget)
 *   [JSON Table Widget](En-JsonTable-Widget)
+*   [ECharts Widget](En-Echarts-Widget)
+*   [ECharts JSON Formats](En-Echarts-JSON-Formats)
+*   [Theme Studio](En-Theme-Studio)
