@@ -22,6 +22,7 @@
 *   [ECharts Widget](De-Echarts-Widget)
 *   [ECharts JSON-Formate](De-Echarts-JSON-Formate)
 *   [Theme-Studio](De-Theme-Studio)
+*   [KI-Assistent](De-AI-Assistant)
 
 ***
 
@@ -42,3 +43,4 @@
 *   [ECharts Widget](En-Echarts-Widget)
 *   [ECharts JSON Formats](En-Echarts-JSON-Formats)
 *   [Theme Studio](En-Theme-Studio)
+*   [AI Assistant](En-AI-Assistant)
