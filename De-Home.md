@@ -379,5 +379,14 @@ Die Widget Collection umfasst folgende Widgets:
 *   [Gerätestatus](De-Heating-Device-Status-Widget) - Ein Gerät mit Meldungen und Zustand: Funk, Batterie, Konfiguration, Ventile; Palettengruppe „Widget-Sammlung · Heizung“
 *   [Boost und Urlaub](De-Heating-Boost-Holiday-Widget) - Boost starten und Urlaub planen für eine Heizzone; Palettengruppe „Widget-Sammlung · Heizung“
 *   [Verlauf](De-Heating-History-Widget) - Ist, Soll und Ventil einer Heizzone heute und über 7 Tage aus der Aufzeichnung; Palettengruppe „Widget-Sammlung · Heizung“
+*   [Uhr und Tagesblick](De-DateTime-Day-View-Widget) - Uhrzeit, Datum und Sonne, auf Wunsch mit Terminen und Feiertag; Palettengruppe „Widget-Sammlung · Zeit & Datum“
+*   [Tagesring](De-DateTime-Day-Ring-Widget) - der Tag als 24-Stunden-Ring mit Tag, Nacht und Terminen oder als analoges Zifferblatt; Palettengruppe „Widget-Sammlung · Zeit & Datum“
+*   [Zeitpunkte](De-DateTime-Points-Widget) - wie lange etwas noch dauert oder her ist: Abfuhr, Restzeit eines Geräts, seit wann ein Fenster offen ist; Palettengruppe „Widget-Sammlung · Zeit & Datum“
+*   [Weltzeit](De-DateTime-World-Clock-Widget) - die Uhrzeit an mehreren Orten der Welt, mit Zeitunterschied und Tag und Nacht; Palettengruppe „Widget-Sammlung · Zeit & Datum“
+*   [Wecker](De-DateTime-Alarm-Widget) - stellt eine Weckzeit mit Wochentagen ein und schaltet sie ein oder aus; auslösen muss ein Skript; Palettengruppe „Widget-Sammlung · Zeit & Datum“
+*   [Zeitraum](De-DateTime-Period-Widget) - ein Zeitraum von–bis als Tage, Uhrzeiten oder Zeitpunkte, zum Stellen am Widget, mit Lage und Schalter; Palettengruppe „Widget-Sammlung · Zeit & Datum“
+*   [Kalender](De-DateTime-Calendar-Widget) - ein Monat mit Terminen und Feiertagen; ein Tipp zeigt einen Tag und kann ihn als Datum speichern; Palettengruppe „Widget-Sammlung · Zeit & Datum“
+*   [Sonne & Mond](De-DateTime-Sun-Moon-Widget) - der Mond als Bild mit Phase, Auf- und Untergang, sein Zyklus mit den nächsten Hauptphasen oder die Sonne über deinem Haus; Palettengruppe „Widget-Sammlung · Zeit & Datum“
+*   [Adapter und Formate](De-DateTime-Adapters) - welcher Adapter zu welchem Zeit-&-Datum-Widget passt und welche Form du einstellst
 *   [Theme-Studio](De-Theme-Studio) - Collection-weiter Theme-Editor (Farben, Schrift, Form) für alle Widgets der Sammlung
 *   [KI-Assistent](De-AI-Assistant) - Collection-Widgets mit dem KI-Assistenten von vis-2 oder einem externen MCP-Client bauen: Set nennen, Beispiel-Prompts, Vorlagen, Grenzen
