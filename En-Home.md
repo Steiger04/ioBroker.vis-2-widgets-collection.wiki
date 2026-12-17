@@ -379,6 +379,7 @@ The Widget Collection includes the following widgets:
 *   [Device Status](En-Heating-Device-Status-Widget) - One device with messages and condition: radio, battery, configuration, valves; palette group "Widget collection · Heating"
 *   [Boost and Holiday](En-Heating-Boost-Holiday-Widget) - Start a boost and plan a holiday for one heating zone; palette group "Widget collection · Heating"
 *   [History](En-Heating-History-Widget) - Actual, set point and valve of a heating zone today and over 7 days from the recording; palette group "Widget collection · Heating"
+*   [Date & Time Widgets](En-DateTime-Overview) - Overview of the eight date & time widgets: which one for what, what it needs, quick start
 *   [Clock and Day View](En-DateTime-Day-View-Widget) - Time, date and sun, if you like with appointments and the next holiday; palette group "Widget collection · Date & time"
 *   [Day Ring](En-DateTime-Day-Ring-Widget) - the day as a 24-hour ring with day, night and appointments, or as an analogue clock face; palette group "Widget collection · Date & time"
 *   [Points in Time](En-DateTime-Points-Widget) - how long until or since something: collection days, a device's remaining time, how long a window is open; palette group "Widget collection · Date & time"
@@ -388,5 +389,14 @@ The Widget Collection includes the following widgets:
 *   [Calendar](En-DateTime-Calendar-Widget) - a month with appointments and holidays; a tap shows a day and can store it as a date; palette group "Widget collection · Date & time"
 *   [Sun & Moon](En-DateTime-Sun-Moon-Widget) - the moon as a picture with its phase, rise and set, its cycle with the next main phases, or the sun over your house; palette group "Widget collection · Date & time"
 *   [Adapters and Formats](En-DateTime-Adapters) - which adapter fits which date & time widget, and which form to set
+*   [House Widgets](En-House-Widgets) - Overview of the seven house widgets: which one for what, what you need to know, quick start
+*   [Set Up House](En-House-Setup) - The window in which you enter lamps, windows, smoke detectors, locks, temperatures and garden devices once for all of them
+*   [House](En-House-Overview-Widget) - the house as a drawing: what is open, on or not locked, with "All off"; palette group "Widget collection · House"
+*   [Room](En-House-Room-Widget) - one room as its window, with temperature and one switch for all its lamps; palette group "Widget collection · House"
+*   [Front Door](En-House-Front-Door-Widget) - on the way out: can I go, and what is left to do; switches off the light and locks the door; palette group "Widget collection · House"
+*   [Good Night](En-House-Good-Night-Widget) - before sleep: a moon that gets fuller the less is open; palette group "Widget collection · House"
+*   [Light Trace](En-House-Light-Trace-Widget) - when light was on, a window open and the front door unlocked in the last 24 hours; palette group "Widget collection · House"
+*   [Still Open](En-House-Open-Items-Widget) - a list of what is open or on, and since when; palette group "Widget collection · House"
+*   [Garden](En-House-Garden-Widget) - water beds, send robot mowers off, see soil moisture and the rain barrel, with an overview of the garden adapters; palette group "Widget collection · House"
 *   [Theme Studio](En-Theme-Studio) - Collection-wide theme editor (colors, typography, shape) for all widgets of the collection
 *   [AI Assistant](En-AI-Assistant) - Build collection widgets with the vis-2 AI assistant or an external MCP client: naming the set, example prompts, templates, limits
